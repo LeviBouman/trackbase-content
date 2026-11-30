@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [Trackbase vs Profound: Which AI Visibility Platform Fits You?](https://content.trackbase.ai/blog/trackbase-vs-profound.md) · 2026-07-11 (updated 2026-11-30) · HTML: https://trackbase.ai/blog/trackbase-vs-profound
+- [How to Monitor Where AI Models Mention or Cite Your Company](https://content.trackbase.ai/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company.md) · 2026-11-30 (updated 2026-11-30) · HTML: https://trackbase.ai/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company
 - [How to Find and Fix What AI Gets Wrong About Your Brand](https://content.trackbase.ai/blog/fix-what-ai-gets-wrong-about-your-brand.md) · 2026-07-23 (updated 2026-11-27) · HTML: https://trackbase.ai/blog/fix-what-ai-gets-wrong-about-your-brand
 - [How to Monitor AI Answer Accuracy About Your Brand](https://content.trackbase.ai/blog/how-to-monitor-ai-answer-accuracy-about-your-brand.md) · 2026-11-27 (updated 2026-11-27) · HTML: https://trackbase.ai/blog/how-to-monitor-ai-answer-accuracy-about-your-brand
 - [How to Measure AI Share of Voice (With the Formula)](https://content.trackbase.ai/blog/how-to-measure-ai-share-of-voice.md) · 2026-07-29 (updated 2026-11-25) · HTML: https://trackbase.ai/blog/how-to-measure-ai-share-of-voice
@@ -65,10 +67,11 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
 - [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (updated 2026-07-17) · HTML: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
 - [9 Best Profound Alternatives for AI Visibility Tracking (2026)](https://content.trackbase.ai/blog/best-profound-alternatives.md) · 2026-07-14 (updated 2026-07-14) · HTML: https://trackbase.ai/blog/best-profound-alternatives
-- [Trackbase vs Profound: Which AI Visibility Platform Fits You?](https://content.trackbase.ai/blog/trackbase-vs-profound.md) · 2026-07-11 (updated 2026-07-11) · HTML: https://trackbase.ai/blog/trackbase-vs-profound
 
 ## Artikelen (Nederlands)
 
+- [Trackbase vs Profound: welke AI-visibility-tool past bij jou?](https://content.trackbase.ai/nl/blog/trackbase-vs-profound.md) · 2026-07-11 (bijgewerkt 2026-11-30) · HTML: https://trackbase.ai/nl/blog/trackbase-vs-profound
+- [Zo monitor je waar AI-modellen je bedrijf noemen of citeren](https://content.trackbase.ai/nl/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company.md) · 2026-11-30 (bijgewerkt 2026-11-30) · HTML: https://trackbase.ai/nl/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company
 - [Wat AI fout doet over je merk: ontdekken en herstellen](https://content.trackbase.ai/nl/blog/fix-what-ai-gets-wrong-about-your-brand.md) · 2026-07-23 (bijgewerkt 2026-11-27) · HTML: https://trackbase.ai/nl/blog/fix-what-ai-gets-wrong-about-your-brand
 - [AI-antwoorden over je merk op juistheid monitoren](https://content.trackbase.ai/nl/blog/how-to-monitor-ai-answer-accuracy-about-your-brand.md) · 2026-11-27 (bijgewerkt 2026-11-27) · HTML: https://trackbase.ai/nl/blog/how-to-monitor-ai-answer-accuracy-about-your-brand
 - [Zo bereken je je AI share of voice (met formule)](https://content.trackbase.ai/nl/blog/how-to-measure-ai-share-of-voice.md) · 2026-07-29 (bijgewerkt 2026-11-25) · HTML: https://trackbase.ai/nl/blog/how-to-measure-ai-share-of-voice
@@ -126,4 +129,3 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools
 - [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (bijgewerkt 2026-07-17) · HTML: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company
 - [De 9 beste alternatieven voor Profound om je AI visibility tracking te meten (2026)](https://content.trackbase.ai/nl/blog/best-profound-alternatives.md) · 2026-07-14 (bijgewerkt 2026-07-14) · HTML: https://trackbase.ai/nl/blog/best-profound-alternatives
-- [Trackbase vs Profound: welke AI-visibility-tool past bij jou?](https://content.trackbase.ai/nl/blog/trackbase-vs-profound.md) · 2026-07-11 (bijgewerkt 2026-07-11) · HTML: https://trackbase.ai/nl/blog/trackbase-vs-profound

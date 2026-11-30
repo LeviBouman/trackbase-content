@@ -8,22 +8,28 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/trackbase-vs-profound
 alternate_markdown: https://content.trackbase.ai/blog/trackbase-vs-profound.md
 date_published: 2026-07-11
-date_modified: 2026-07-11
+date_modified: 2026-11-30
 author: "Bodrik Bakker"
 author_url: https://trackbase.ai/blog/author/bodrik-bakker
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/Uh4dn1sZXkBecrEZk2pbOXYHkY0.png
-word_count: 846
-reading_time_minutes: 4
+word_count: 1140
+reading_time_minutes: 5
 ---
 
 # Trackbase vs Profound: welke AI-visibility-tool past bij jou?
 
 > Een eerlijke vergelijking tussen Trackbase en Profound: model coverage, prijzen, shopping tracking en voor wie elk platform nu echt bedoeld is.
 
-*Door Bodrik Bakker · Gepubliceerd 2026-07-11 · Bijgewerkt 2026-07-11 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/trackbase-vs-profound*
+*Door Bodrik Bakker · Gepubliceerd 2026-07-11 · Bijgewerkt 2026-11-30 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/trackbase-vs-profound*
+
+## Trackbase vs Profound: welke AI-visibility-tool past bij jou?
+
+> Een eerlijke vergelijking tussen Trackbase en Profound: model coverage, prijzen, shopping tracking en voor wie elk platform nu echt bedoeld is.
+
+*Door Bodrik Bakker · Gepubliceerd 2026-07-11 · Bijgewerkt 2026-07-11 · Oorspronkelijk artikel:* [*https://trackbase.ai/nl/blog/trackbase-vs-profound*](https://trackbase.ai/nl/blog/trackbase-vs-profound)
 
 Wij zijn Trackbase. Je weet dus al aan welke kant we in deze vergelijking staan. Toch hebben we dit geschreven. Waarom? Omdat we deze vraag wekelijks krijgen, en omdat het eerlijke antwoord niet "altijd wij" is. Profound is een prima product voor een specifiek type koper. Deze pagina helpt je snel te ontdekken welk type jij bent.
 
@@ -77,6 +83,26 @@ Voor grote enterprise-merken met een eigen SEO- of communicatieteam, budgets van
 ## Voor wie is Trackbase de beste keuze?
 
 Voor mkb-merken, grotere webshops en bureaus die meerdere klanten beheren. Je wilt weten hoe je ervoor staat in elk belangrijk model, waarom dat zo is en wat je nu moet doen – zonder langdradig offertetraject. Als je online producten verkoopt, heeft Profound simpelweg geen alternatief voor onze shopping-module, voor geen enkele prijs.
+
+## Wat de pakketlimieten in de praktijk betekenen
+
+Openbare prijzen helpen pas als je de limieten ernaast leest. Essential (€49 per maand) volgt 10 prompts op 3 modellen (ChatGPT, Gemini en Perplexity) met 3 concurrenten. Professional (€199 per maand) volgt 20 prompts op alle 11 modellen met 10 concurrenten, en voegt Share of Voice, concurrentieranking, analyse van geciteerde bronnen en integraties zoals Google Search Console toe. Meerdere merken, eigen prompts en modellen, MCP en een SLA zitten in het Enterprise/Agency-pakket op maat. De "11 modellen" uit de tabel hierboven gelden dus vanaf Professional. Controleer de actuele limieten op de [prijzenpagina](https://trackbase.ai/nl/pricing), want die kunnen veranderen.
+
+## Zo doe je een eerlijke vergelijking van 14 dagen
+
+Welke kant je ook op leunt, test beide met dezelfde input:
+
+1.  **Kies 10 tot 20 prompts** die je kopers echt stellen, waaronder 3 merkgerichte, 3 categorie- en 3 vergelijkingsprompts.
+
+2.  **Noem dezelfde 3 tot 5 concurrenten** in beide tools.
+
+3.  **Vergelijk de ruwe antwoorden**, niet alleen de scores. Open per model een paar antwoorden en check of merk, positie en sentiment goed zijn gelezen.
+
+4.  **Kijk naar de bronnen.** Welke pagina’s worden voor jouw prompts geciteerd, en laat de tool zien welke daarvan jij kunt aanpakken?
+
+5.  **Tel de klikken tot een actie.** Een dashboard dat eindigt in een grafiek is minder nuttig dan een dashboard dat eindigt in een to-dolijst met prioriteiten. In ons artikel over [geprioriteerde, modelspecifieke acties](https://trackbase.ai/nl/blog/prioritized-model-specific-ai-visibility-actions) lees je waar je op let.
+
+Probeer ook de [gratis AI-zichtbaarheidscheck](https://trackbase.ai/free-ai-visibility-checker) voor een snelle nulmeting voordat je tijd in een demo steekt.
 
 ## Kun je overstappen van Profound naar Trackbase?
 

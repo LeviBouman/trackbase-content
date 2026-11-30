@@ -8,22 +8,28 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/trackbase-vs-profound
 alternate_markdown: https://content.trackbase.ai/nl/blog/trackbase-vs-profound.md
 date_published: 2026-07-11
-date_modified: 2026-07-11
+date_modified: 2026-11-30
 author: "Bodrik Bakker"
 author_url: https://trackbase.ai/blog/author/bodrik-bakker
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/Uh4dn1sZXkBecrEZk2pbOXYHkY0.png
-word_count: 800
-reading_time_minutes: 4
+word_count: 1097
+reading_time_minutes: 5
 ---
 
 # Trackbase vs Profound: Which AI Visibility Platform Fits You?
 
 > An honest comparison between Trackbase and Profound: model coverage, pricing, shopping tracking and who each platform is actually for.
 
-*By Bodrik Bakker · Published 2026-07-11 · Updated 2026-07-11 · Original article: https://trackbase.ai/blog/trackbase-vs-profound*
+*By Bodrik Bakker · Published 2026-07-11 · Updated 2026-11-30 · Original article: https://trackbase.ai/blog/trackbase-vs-profound*
+
+## Trackbase vs Profound: Which AI Visibility Platform Fits You?
+
+> An honest comparison between Trackbase and Profound: model coverage, pricing, shopping tracking and who each platform is actually for.
+
+*By Bodrik Bakker · Published 2026-07-11 · Updated 2026-07-11 · Original article:* [*https://trackbase.ai/blog/trackbase-vs-profound*](https://trackbase.ai/blog/trackbase-vs-profound)
 
 We are Trackbase, so you know which side of this comparison we are on. We wrote it anyway because the question lands in our inbox weekly, and because the honest answer is not "always us". Profound is a good product for a specific type of buyer. This page exists to help you figure out quickly which type you are.
 
@@ -77,6 +83,26 @@ An enterprise brand with a dedicated SEO or comms team, budget in the high hundr
 ## Who should pick Trackbase?
 
 SMB and mid-market brands, webshops, and [agencies managing](https://trackbase.ai/solutions/agency) multiple clients. You want to know where you stand across every model that matters, why, and what to do next, without a quote process. If you sell products online, the shopping module has no equivalent at Profound at any price.
+
+## What the plan limits mean in practice
+
+Public pricing only helps if you read the limits next to it. Essential (€49 per month) tracks 10 prompts on 3 models (ChatGPT, Gemini and Perplexity) with 3 competitors. Professional (€199 per month) tracks 20 prompts on all 11 models with 10 competitors, and adds Share of Voice, competitor ranking, cited-source analysis and integrations such as Google Search Console. Multiple brands, custom prompts and models, MCP and an SLA sit in the custom Enterprise/Agency plan. So the "11 models" in the table above applies from Professional upward. Check current limits on the [pricing page](https://trackbase.ai/pricing) before you decide, because they change.
+
+## How to run a fair 14-day comparison
+
+Whichever way you lean, test both with the same inputs:
+
+1.  **Pick 10 to 20 prompts** your buyers really ask, including 3 branded, 3 category and 3 comparison prompts.
+
+2.  **Name the same 3 to 5 competitors** in both tools.
+
+3.  **Compare the raw answers**, not only the scores. Open a few responses per model and check that the brand, position and sentiment were read correctly.
+
+4.  **Look at the sources.** Which pages get cited for your prompts, and does the tool show you which of them you could act on?
+
+5.  **Count the clicks to an action.** A dashboard that ends in a chart is less useful than one that ends in a prioritized to-do list. Our post on [prioritized, model-specific actions](https://trackbase.ai/blog/prioritized-model-specific-ai-visibility-actions) explains what to look for.
+
+Also try the [free AI visibility checker](https://trackbase.ai/free-ai-visibility-checker) for a quick baseline before you spend time on either demo.
 
 ## Can you switch from Profound to Trackbase?
 
