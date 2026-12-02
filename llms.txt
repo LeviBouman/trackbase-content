@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [AI Search Engines Are Becoming Purchase Channels: Why Your Brand Needs Visibility Now](https://content.trackbase.ai/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md): More and more people no longer type their purchase questions into Google, but into ChatGPT, Claude or Perplexity. New industry research shows how fast that behaviour is changing, and what it means for brands that depend on being found online.
+- [AI Visibility Tool Pricing Compared: What You Actually Pay](https://content.trackbase.ai/blog/ai-visibility-tool-pricing-compared-what-you-actually-pay-for.md): AI visibility tools cost $29 to thousands per month, but sticker prices mislead. Compare real cost per tracked answer for Trackbase, Otterly, Peec and Semrush.
 - [Trackbase vs Profound: Which AI Visibility Platform Fits You?](https://content.trackbase.ai/blog/trackbase-vs-profound.md): An honest comparison between Trackbase and Profound: model coverage, pricing, shopping tracking and who each platform is actually for.
 - [How to Monitor Where AI Models Mention or Cite Your Company](https://content.trackbase.ai/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company.md): A six-step workflow to track where ChatGPT, Gemini, Perplexity and Claude mention or cite your company: prompt library, answer log, source analysis and cadence.
 - [How to Find and Fix What AI Gets Wrong About Your Brand](https://content.trackbase.ai/blog/fix-what-ai-gets-wrong-about-your-brand.md): AI models spread outdated facts, fabrications and entity confusion about brands. A source-first process to find the errors, fix them and verify the improvement.
@@ -53,7 +55,6 @@
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md): Visibility Score, Share of Voice, citations, sentiment and position: the five metrics that show whether your GEO strategy is actually working.
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md): A single ChatGPT check tells you nothing. Learn how to build a repeatable test to know if AI models actually recommend, cite, or ignore your brand.
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
-- [AI Search Engines Are Becoming Purchase Channels: Why Your Brand Needs Visibility Now](https://content.trackbase.ai/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md): More and more people no longer type their purchase questions into Google, but into ChatGPT, Claude or Perplexity. New industry research shows how fast that behaviour is changing, and what it means for brands that depend on being found online.
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
 - [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md): AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
 - [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md): Find the prompts your brand is losing because the winning content is not yours. A timed four-step process, from prompt list to ranked build list.
@@ -66,6 +67,8 @@
 
 ## Artikelen (nl-NL)
 
+- [AI-zoekmachines worden aankoopkanalen: waarom jouw merk nu zichtbaarheid nodig heeft](https://content.trackbase.ai/nl/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md)
+- [Prijzen AI-zichtbaarheidstools vergeleken: wat betaal je echt?](https://content.trackbase.ai/nl/blog/ai-visibility-tool-pricing-compared-what-you-actually-pay-for.md)
 - [Trackbase vs Profound: welke AI-visibility-tool past bij jou?](https://content.trackbase.ai/nl/blog/trackbase-vs-profound.md)
 - [Zo monitor je waar AI-modellen je bedrijf noemen of citeren](https://content.trackbase.ai/nl/blog/how-to-monitor-where-ai-models-mention-or-cite-your-company.md)
 - [Wat AI fout doet over je merk: ontdekken en herstellen](https://content.trackbase.ai/nl/blog/fix-what-ai-gets-wrong-about-your-brand.md)
@@ -115,7 +118,6 @@
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md)
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md)
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
-- [AI-zoekmachines worden aankoopkanalen: waarom jouw merk nu zichtbaarheid nodig heeft](https://content.trackbase.ai/nl/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md)
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
 - [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md)
 - [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md)
