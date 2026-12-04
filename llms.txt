@@ -6,6 +6,7 @@
 
 - [7 GEO Metrics That Actually Matter (And How to Track Them)](https://content.trackbase.ai/blog/geo-metrics-that-matter.md): Presence rate, Share of Voice, citations, sentiment, AI referrals and crawler activity: the seven numbers that cover Generative Engine Optimization on one page.
 - [Otterly vs Peec AI vs Trackbase: Which Tool Fits in 2026?](https://content.trackbase.ai/blog/otterly-vs-peec-vs-trackbase.md): Otterly, Peec AI and Trackbase compared on price per prompt, model coverage, guidance and EU hosting, with an honest look at where each one wins.
+- [IndexNow Explained: Get New Pages Indexed Faster for AI Search](https://content.trackbase.ai/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md): IndexNow pushes new URLs to Bing and other search engines instead of waiting for a crawler. What it does, who supports it, how to set it up and what it can't promise.
 - [AI Search Engines Are Becoming Purchase Channels: Why Your Brand Needs Visibility Now](https://content.trackbase.ai/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md): More and more people no longer type their purchase questions into Google, but into ChatGPT, Claude or Perplexity. New industry research shows how fast that behaviour is changing, and what it means for brands that depend on being found online.
 - [AI Visibility Tool Pricing Compared: What You Actually Pay](https://content.trackbase.ai/blog/ai-visibility-tool-pricing-compared-what-you-actually-pay-for.md): AI visibility tools cost $29 to thousands per month, but sticker prices mislead. Compare real cost per tracked answer for Trackbase, Otterly, Peec and Semrush.
 - [Trackbase vs Profound: Which AI Visibility Platform Fits You?](https://content.trackbase.ai/blog/trackbase-vs-profound.md): An honest comparison between Trackbase and Profound: model coverage, pricing, shopping tracking and who each platform is actually for.
@@ -70,6 +71,7 @@
 
 - [7 GEO-metrics die er wél toe doen (en hoe je ze meet)](https://content.trackbase.ai/nl/blog/geo-metrics-that-matter.md)
 - [Otterly vs Peec AI vs Trackbase: welke tool past in 2026?](https://content.trackbase.ai/nl/blog/otterly-vs-peec-vs-trackbase.md)
+- [IndexNow uitgelegd: nieuwe pagina's sneller geïndexeerd voor AI-zoeken](https://content.trackbase.ai/nl/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md)
 - [AI-zoekmachines worden aankoopkanalen: waarom jouw merk nu zichtbaarheid nodig heeft](https://content.trackbase.ai/nl/blog/ai-search-engines-are-becoming-purchase-channels-why-your-brand-needs-visibility-now.md)
 - [Prijzen AI-zichtbaarheidstools vergeleken: wat betaal je echt?](https://content.trackbase.ai/nl/blog/ai-visibility-tool-pricing-compared-what-you-actually-pay-for.md)
 - [Trackbase vs Profound: welke AI-visibility-tool past bij jou?](https://content.trackbase.ai/nl/blog/trackbase-vs-profound.md)
