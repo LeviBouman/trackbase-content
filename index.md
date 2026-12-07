@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (updated 2026-12-07) · HTML: https://trackbase.ai/blog/ai-visibility-content-gap-analysis
+- [Ahrefs Brand Radar vs Trackbase: Add-On or Dedicated Tool?](https://content.trackbase.ai/blog/ahrefs-brand-radar-vs-trackbase.md) · 2026-12-07 (updated 2026-12-07) · HTML: https://trackbase.ai/blog/ahrefs-brand-radar-vs-trackbase
 - [7 GEO Metrics That Actually Matter (And How to Track Them)](https://content.trackbase.ai/blog/geo-metrics-that-matter.md) · 2026-08-04 (updated 2026-12-04) · HTML: https://trackbase.ai/blog/geo-metrics-that-matter
 - [Otterly vs Peec AI vs Trackbase: Which Tool Fits in 2026?](https://content.trackbase.ai/blog/otterly-vs-peec-vs-trackbase.md) · 2026-12-04 (updated 2026-12-04) · HTML: https://trackbase.ai/blog/otterly-vs-peec-vs-trackbase
 - [IndexNow Explained: Get New Pages Indexed Faster for AI Search](https://content.trackbase.ai/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md) · 2026-12-04 (updated 2026-12-04) · HTML: https://trackbase.ai/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search
@@ -64,7 +66,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (updated 2026-08-13) · HTML: https://trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring
 - [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (updated 2026-08-10) · HTML: https://trackbase.ai/blog/monitor-changes-in-ai-answers-over-time
-- [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (updated 2026-08-07) · HTML: https://trackbase.ai/blog/ai-visibility-content-gap-analysis
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md) · 2026-08-01 (updated 2026-08-01) · HTML: https://trackbase.ai/blog/ai-visibility-vs-seo
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (updated 2026-07-26) · HTML: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
@@ -73,6 +74,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Artikelen (Nederlands)
 
+- [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (bijgewerkt 2026-12-07) · HTML: https://trackbase.ai/nl/blog/ai-visibility-content-gap-analysis
+- [Ahrefs Brand Radar vs Trackbase: add-on of gespecialiseerde tool?](https://content.trackbase.ai/nl/blog/ahrefs-brand-radar-vs-trackbase.md) · 2026-12-07 (bijgewerkt 2026-12-07) · HTML: https://trackbase.ai/nl/blog/ahrefs-brand-radar-vs-trackbase
 - [7 GEO-metrics die er wél toe doen (en hoe je ze meet)](https://content.trackbase.ai/nl/blog/geo-metrics-that-matter.md) · 2026-08-04 (bijgewerkt 2026-12-04) · HTML: https://trackbase.ai/nl/blog/geo-metrics-that-matter
 - [Otterly vs Peec AI vs Trackbase: welke tool past in 2026?](https://content.trackbase.ai/nl/blog/otterly-vs-peec-vs-trackbase.md) · 2026-12-04 (bijgewerkt 2026-12-04) · HTML: https://trackbase.ai/nl/blog/otterly-vs-peec-vs-trackbase
 - [IndexNow uitgelegd: nieuwe pagina's sneller geïndexeerd voor AI-zoeken](https://content.trackbase.ai/nl/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md) · 2026-12-04 (bijgewerkt 2026-12-04) · HTML: https://trackbase.ai/nl/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search
@@ -129,7 +132,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (bijgewerkt 2026-08-13) · HTML: https://trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring
 - [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (bijgewerkt 2026-08-10) · HTML: https://trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time
-- [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (bijgewerkt 2026-08-07) · HTML: https://trackbase.ai/nl/blog/ai-visibility-content-gap-analysis
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md) · 2026-08-01 (bijgewerkt 2026-08-01) · HTML: https://trackbase.ai/nl/blog/ai-visibility-vs-seo
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (bijgewerkt 2026-07-26) · HTML: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools

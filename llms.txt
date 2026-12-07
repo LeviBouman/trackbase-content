@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md): Find the prompts your brand is losing because the winning content is not yours. A timed four-step process, from prompt list to ranked build list.
+- [Ahrefs Brand Radar vs Trackbase: Add-On or Dedicated Tool?](https://content.trackbase.ai/blog/ahrefs-brand-radar-vs-trackbase.md): Ahrefs Brand Radar and Trackbase compared on model coverage, check-based vs flat pricing, guidance and EU hosting, so you can choose by workflow, not hype.
 - [7 GEO Metrics That Actually Matter (And How to Track Them)](https://content.trackbase.ai/blog/geo-metrics-that-matter.md): Presence rate, Share of Voice, citations, sentiment, AI referrals and crawler activity: the seven numbers that cover Generative Engine Optimization on one page.
 - [Otterly vs Peec AI vs Trackbase: Which Tool Fits in 2026?](https://content.trackbase.ai/blog/otterly-vs-peec-vs-trackbase.md): Otterly, Peec AI and Trackbase compared on price per prompt, model coverage, guidance and EU hosting, with an honest look at where each one wins.
 - [IndexNow Explained: Get New Pages Indexed Faster for AI Search](https://content.trackbase.ai/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md): IndexNow pushes new URLs to Bing and other search engines instead of waiting for a crawler. What it does, who supports it, how to set it up and what it can't promise.
@@ -60,7 +62,6 @@
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
 - [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md): AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
-- [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md): Find the prompts your brand is losing because the winning content is not yours. A timed four-step process, from prompt list to ranked build list.
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md): SEO ranks pages, AI models recommend brands. The five structural differences, the metric mapping between the two, and why you still need both.
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md): Training data, live retrieval, authority and consensus: the four forces behind every AI brand recommendation, and which lever to pull for each.
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md): We compared 15 tools that track brand visibility in ChatGPT, Gemini and Perplexity. Pricing, model coverage and honest watch outs, including for our own platform.
@@ -69,6 +70,8 @@
 
 ## Artikelen (nl-NL)
 
+- [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md)
+- [Ahrefs Brand Radar vs Trackbase: add-on of gespecialiseerde tool?](https://content.trackbase.ai/nl/blog/ahrefs-brand-radar-vs-trackbase.md)
 - [7 GEO-metrics die er wél toe doen (en hoe je ze meet)](https://content.trackbase.ai/nl/blog/geo-metrics-that-matter.md)
 - [Otterly vs Peec AI vs Trackbase: welke tool past in 2026?](https://content.trackbase.ai/nl/blog/otterly-vs-peec-vs-trackbase.md)
 - [IndexNow uitgelegd: nieuwe pagina's sneller geïndexeerd voor AI-zoeken](https://content.trackbase.ai/nl/blog/indexnow-explained-get-new-pages-indexed-faster-for-ai-search.md)
@@ -125,7 +128,6 @@
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
 - [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md)
-- [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md)
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md)
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md)
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md)
