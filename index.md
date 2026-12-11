@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (updated 2026-12-11) · HTML: https://trackbase.ai/blog/monitor-changes-in-ai-answers-over-time
+- [Schema Markup Validation Checklist for AI Search](https://content.trackbase.ai/blog/schema-markup-validation-checklist-for-ai-search.md) · 2026-12-11 (updated 2026-12-11) · HTML: https://trackbase.ai/blog/schema-markup-validation-checklist-for-ai-search
 - [Semrush and HubSpot vs. a Dedicated AI Visibility Platform: Which Do You Need?](https://content.trackbase.ai/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md) · 2026-09-14 (updated 2026-12-09) · HTML: https://trackbase.ai/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform
 - [Free AI Visibility Checker: What a Snapshot Shows and Misses](https://content.trackbase.ai/blog/free-ai-visibility-checker-snapshot-vs-tracking.md) · 2026-12-09 (updated 2026-12-09) · HTML: https://trackbase.ai/blog/free-ai-visibility-checker-snapshot-vs-tracking
 - [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (updated 2026-12-07) · HTML: https://trackbase.ai/blog/ai-visibility-content-gap-analysis
@@ -66,7 +68,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (updated 2026-08-13) · HTML: https://trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring
-- [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (updated 2026-08-10) · HTML: https://trackbase.ai/blog/monitor-changes-in-ai-answers-over-time
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md) · 2026-08-01 (updated 2026-08-01) · HTML: https://trackbase.ai/blog/ai-visibility-vs-seo
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (updated 2026-07-26) · HTML: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
@@ -75,6 +76,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Artikelen (Nederlands)
 
+- [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (bijgewerkt 2026-12-11) · HTML: https://trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time
+- [Schema markup valideren voor AI-zoekmachines: checklist](https://content.trackbase.ai/nl/blog/schema-markup-validation-checklist-for-ai-search.md) · 2026-12-11 (bijgewerkt 2026-12-11) · HTML: https://trackbase.ai/nl/blog/schema-markup-validation-checklist-for-ai-search
 - [Semrush en HubSpot of een dedicated AI visibility platform: wat heb je nodig?](https://content.trackbase.ai/nl/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md) · 2026-09-14 (bijgewerkt 2026-12-09) · HTML: https://trackbase.ai/nl/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform
 - [Gratis AI-zichtbaarheidscheck: wat een momentopname wel en niet toont](https://content.trackbase.ai/nl/blog/free-ai-visibility-checker-snapshot-vs-tracking.md) · 2026-12-09 (bijgewerkt 2026-12-09) · HTML: https://trackbase.ai/nl/blog/free-ai-visibility-checker-snapshot-vs-tracking
 - [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md) · 2026-08-07 (bijgewerkt 2026-12-07) · HTML: https://trackbase.ai/nl/blog/ai-visibility-content-gap-analysis
@@ -133,7 +136,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (bijgewerkt 2026-08-13) · HTML: https://trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring
-- [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md) · 2026-08-10 (bijgewerkt 2026-08-10) · HTML: https://trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md) · 2026-08-01 (bijgewerkt 2026-08-01) · HTML: https://trackbase.ai/nl/blog/ai-visibility-vs-seo
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (bijgewerkt 2026-07-26) · HTML: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools

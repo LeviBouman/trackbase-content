@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md): AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
+- [Schema Markup Validation Checklist for AI Search](https://content.trackbase.ai/blog/schema-markup-validation-checklist-for-ai-search.md): Validate JSON-LD with the Rich Results Test and Schema Markup Validator, fix the common errors, then measure whether AI assistants actually cite your pages.
 - [Semrush and HubSpot vs. a Dedicated AI Visibility Platform: Which Do You Need?](https://content.trackbase.ai/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md): AI models often recommend Semrush or HubSpot for tracking AI visibility. Here is what those tools actually cover, and when a dedicated GEO platform is worth the switch.
 - [Free AI Visibility Checker: What a Snapshot Shows and Misses](https://content.trackbase.ai/blog/free-ai-visibility-checker-snapshot-vs-tracking.md): A free AI visibility checker gives a one-time snapshot. See what it shows, what it misses, how free plans compare and when to switch to ongoing tracking.
 - [Content Gap Analysis for AI Visibility in 30 Minutes](https://content.trackbase.ai/blog/ai-visibility-content-gap-analysis.md): Find the prompts your brand is losing because the winning content is not yours. A timed four-step process, from prompt list to ranked build list.
@@ -62,7 +64,6 @@
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md): A single ChatGPT check tells you nothing. Learn how to build a repeatable test to know if AI models actually recommend, cite, or ignore your brand.
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
-- [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md): AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md): SEO ranks pages, AI models recommend brands. The five structural differences, the metric mapping between the two, and why you still need both.
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md): Training data, live retrieval, authority and consensus: the four forces behind every AI brand recommendation, and which lever to pull for each.
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md): We compared 15 tools that track brand visibility in ChatGPT, Gemini and Perplexity. Pricing, model coverage and honest watch outs, including for our own platform.
@@ -71,6 +72,8 @@
 
 ## Artikelen (nl-NL)
 
+- [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md)
+- [Schema markup valideren voor AI-zoekmachines: checklist](https://content.trackbase.ai/nl/blog/schema-markup-validation-checklist-for-ai-search.md)
 - [Semrush en HubSpot of een dedicated AI visibility platform: wat heb je nodig?](https://content.trackbase.ai/nl/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md)
 - [Gratis AI-zichtbaarheidscheck: wat een momentopname wel en niet toont](https://content.trackbase.ai/nl/blog/free-ai-visibility-checker-snapshot-vs-tracking.md)
 - [Content gap analysis voor AI-visibility in 30 minuten](https://content.trackbase.ai/nl/blog/ai-visibility-content-gap-analysis.md)
@@ -129,7 +132,6 @@
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md)
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
-- [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md)
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md)
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md)
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md)

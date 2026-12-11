@@ -8,22 +8,22 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time
 alternate_markdown: https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md
 date_published: 2026-08-10
-date_modified: 2026-08-10
+date_modified: 2026-12-11
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/xck3gR9FVNsYNgoKruEX7P56jg.png
-word_count: 685
-reading_time_minutes: 3
+word_count: 1025
+reading_time_minutes: 5
 ---
 
 # How to Monitor Changes in AI Answers About Your Company
 
 > AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
 
-*By Levi Bouman · Published 2026-08-10 · Updated 2026-08-10 · Original article: https://trackbase.ai/blog/monitor-changes-in-ai-answers-over-time*
+*By Levi Bouman · Published 2026-08-10 · Updated 2026-12-11 · Original article: https://trackbase.ai/blog/monitor-changes-in-ai-answers-over-time*
 
 The AI answer about your brand is not a fact, it is a feed. Models retrain, retrieval sources update, competitors publish, and the answer a customer gets in September is not the one another customer got in June. Monitoring changes over time is how you catch the drift early, in both directions.
 
@@ -52,6 +52,27 @@ Aggregate before you react. A brand missing from one run is noise; a brand missi
 ## Which changes deserve an immediate response?
 
 Three, in our experience. A factual error appearing in a high-traffic prompt, because errors replicate across models the longer they stand. A competitor displacing you from a money prompt, because shortlist positions harden with repetition. And a sentiment flip on your brand [prompts](https://trackbase.ai/features/prompt-tracking), because it usually traces to a fresh negative source that is easier to address while it is new. Everything else can wait for the weekly review.
+
+## Which thresholds should trigger an alert?
+
+Fixed rules keep a team calm. The table below is a starting point; tune it after a month of your own data.
+
+| Signal | Noise (log only) | Review in the weekly meeting | Act immediately |
+| --- | --- | --- | --- |
+| Presence in one model | Missing in 1 run | Down 3 or more consecutive days | Gone from a money prompt for a week |
+| Average position | Moves 1 place | Moves 2 or more places for a week | Competitor takes #1 on a money prompt |
+| Sentiment | One negative answer | Same negative framing twice | New negative source cited repeatedly |
+| Cited sources | One source swaps | New competitor page enters the top 5 | A wrong claim traces to a cited page |
+
+## What does a change log entry look like?
+
+A log is only useful if someone can read it in six months. Keep each entry to one line: *2026-11-18, Gemini, presence on "best AI visibility tools" dropped from 5 of 5 runs to 1 of 5, cause: a new comparison article replaced our guide in the cited set, action: refreshed the guide and added a comparison table.* After a quarter, such entries show which actions moved the numbers, and which were busywork.
+
+## Which sources explain most changes?
+
+When an answer changes, the cited sources usually explain why. Open the response, compare the sources with the previous run and look for the page that appeared or disappeared. Trackbase's [cited sources](https://trackbase.ai/glossary/cited-sources) view groups these per prompt and model, and its [prioritized actions](https://trackbase.ai/features/actions) turn the biggest gaps into a to-do list with an impact score from 1 to 10. If you also want to know which of your own pages AI crawlers actually read, [crawler analytics](https://trackbase.ai/features/crawler-analytics) shows visits by GPTBot, ClaudeBot and PerplexityBot per page.
+
+Start without commitment: the [free AI visibility checker](https://trackbase.ai/free-ai-visibility-checker) gives a baseline across ChatGPT, Gemini and Perplexity, and the 14-day trial on [Essential or Professional](https://trackbase.ai/pricing) starts daily tracking. For the metrics to watch, read [the 5 GEO metrics that actually matter](https://trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility), and for platform differences [how to compare platforms that track changes over time](https://trackbase.ai/blog/compare-platforms-that-track-changes-in-ai-answers-over-time).
 
 ## FAQ
 
