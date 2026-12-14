@@ -36,6 +36,24 @@
     "hasNl": true
   },
   {
+    "slug": "what-is-share-of-demand",
+    "id": "acS7eMiv_",
+    "title": "What is Share of Demand? AI visibility weighted by prompt volume",
+    "titleNl": "Wat is Share of Demand? AI-zichtbaarheid gewogen naar prompt volume",
+    "description": "Share of Demand weighs your AI visibility by how much each prompt is asked. Learn how it is calculated, how to read it next to your visibility score and what to do with it.",
+    "date": "2026-12-14",
+    "updated": "2026-12-14",
+    "author": "levi-bouman",
+    "category": "AI Visibility",
+    "words": 976,
+    "url": "https://trackbase.ai/blog/what-is-share-of-demand",
+    "urlNl": "https://trackbase.ai/nl/blog/what-is-share-of-demand",
+    "markdown": "https://content.trackbase.ai/blog/what-is-share-of-demand.md",
+    "markdownNl": "https://content.trackbase.ai/nl/blog/what-is-share-of-demand.md",
+    "image": "https://framerusercontent.com/images/uPO11SUltLKx9c9PsLnqQy4QKHs.png",
+    "hasNl": true
+  },
+  {
     "slug": "monitor-changes-in-ai-answers-over-time",
     "id": "lFXBDniBK",
     "title": "How to Monitor Changes in AI Answers About Your Company",

@@ -6,6 +6,7 @@
 
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
 - [How to Track AI Visibility Across Countries and Languages](https://content.trackbase.ai/blog/how-to-track-ai-visibility-across-countries-and-languages.md): AI answers differ per country and language. Learn how to set up one prompt set per market and report visibility per market instead of one global score.
+- [What is Share of Demand? AI visibility weighted by prompt volume](https://content.trackbase.ai/blog/what-is-share-of-demand.md): Share of Demand weighs your AI visibility by how much each prompt is asked. Learn how it is calculated, how to read it next to your visibility score and what to do with it.
 - [How to Monitor Changes in AI Answers About Your Company](https://content.trackbase.ai/blog/monitor-changes-in-ai-answers-over-time.md): AI answers drift as models retrain and sources change. How to store responses, separate signal from noise and build the routine that catches shifts early.
 - [Schema Markup Validation Checklist for AI Search](https://content.trackbase.ai/blog/schema-markup-validation-checklist-for-ai-search.md): Validate JSON-LD with the Rich Results Test and Schema Markup Validator, fix the common errors, then measure whether AI assistants actually cite your pages.
 - [Semrush and HubSpot vs. a Dedicated AI Visibility Platform: Which Do You Need?](https://content.trackbase.ai/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md): AI models often recommend Semrush or HubSpot for tracking AI visibility. Here is what those tools actually cover, and when a dedicated GEO platform is worth the switch.
@@ -75,6 +76,7 @@
 
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
 - [AI-zichtbaarheid volgen over landen en talen heen](https://content.trackbase.ai/nl/blog/how-to-track-ai-visibility-across-countries-and-languages.md)
+- [Wat is Share of Demand? AI-zichtbaarheid gewogen naar prompt volume](https://content.trackbase.ai/nl/blog/what-is-share-of-demand.md)
 - [Zo monitor je veranderingen in AI-antwoorden over je bedrijf](https://content.trackbase.ai/nl/blog/monitor-changes-in-ai-answers-over-time.md)
 - [Schema markup valideren voor AI-zoekmachines: checklist](https://content.trackbase.ai/nl/blog/schema-markup-validation-checklist-for-ai-search.md)
 - [Semrush en HubSpot of een dedicated AI visibility platform: wat heb je nodig?](https://content.trackbase.ai/nl/blog/semrush-hubspot-vs-dedicated-ai-visibility-platform.md)
