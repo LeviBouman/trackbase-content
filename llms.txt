@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md): SEO ranks pages, AI models recommend brands. The five structural differences, the metric mapping between the two, and why you still need both.
+- [AI SEO agency vs AI visibility software: which pays off?](https://content.trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software.md): Should you hire an AI SEO agency or buy AI visibility software? Compare real costs, what each does, and a simple framework to decide.
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
 - [How to Track AI Visibility Across Countries and Languages](https://content.trackbase.ai/blog/how-to-track-ai-visibility-across-countries-and-languages.md): AI answers differ per country and language. Learn how to set up one prompt set per market and report visibility per market instead of one global score.
 - [What is Share of Demand? AI visibility weighted by prompt volume](https://content.trackbase.ai/blog/what-is-share-of-demand.md): Share of Demand weighs your AI visibility by how much each prompt is asked. Learn how it is calculated, how to read it next to your visibility score and what to do with it.
@@ -66,7 +68,6 @@
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md): Visibility Score, Share of Voice, citations, sentiment and position: the five metrics that show whether your GEO strategy is actually working.
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md): A single ChatGPT check tells you nothing. Learn how to build a repeatable test to know if AI models actually recommend, cite, or ignore your brand.
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
-- [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md): SEO ranks pages, AI models recommend brands. The five structural differences, the metric mapping between the two, and why you still need both.
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md): Training data, live retrieval, authority and consensus: the four forces behind every AI brand recommendation, and which lever to pull for each.
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md): We compared 15 tools that track brand visibility in ChatGPT, Gemini and Perplexity. Pricing, model coverage and honest watch outs, including for our own platform.
 - [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md): A six-step method to track your brand across ChatGPT and 10 other AI models: build a prompt library, score your visibility, and turn the results into action.
@@ -74,6 +75,8 @@
 
 ## Artikelen (nl-NL)
 
+- [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md)
+- [AI-SEO-bureau of AI-zichtbaarheidssoftware: wat loont?](https://content.trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software.md)
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
 - [AI-zichtbaarheid volgen over landen en talen heen](https://content.trackbase.ai/nl/blog/how-to-track-ai-visibility-across-countries-and-languages.md)
 - [Wat is Share of Demand? AI-zichtbaarheid gewogen naar prompt volume](https://content.trackbase.ai/nl/blog/what-is-share-of-demand.md)
@@ -136,7 +139,6 @@
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md)
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md)
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
-- [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md)
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md)
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md)
 - [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md)

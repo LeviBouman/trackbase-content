@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md) · 2026-08-01 (updated 2026-12-16) · HTML: https://trackbase.ai/blog/ai-visibility-vs-seo
+- [AI SEO agency vs AI visibility software: which pays off?](https://content.trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software.md) · 2026-12-16 (updated 2026-12-16) · HTML: https://trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (updated 2026-12-14) · HTML: https://trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring
 - [How to Track AI Visibility Across Countries and Languages](https://content.trackbase.ai/blog/how-to-track-ai-visibility-across-countries-and-languages.md) · 2026-12-14 (updated 2026-12-14) · HTML: https://trackbase.ai/blog/how-to-track-ai-visibility-across-countries-and-languages
 - [What is Share of Demand? AI visibility weighted by prompt volume](https://content.trackbase.ai/blog/what-is-share-of-demand.md) · 2026-12-14 (updated 2026-12-14) · HTML: https://trackbase.ai/blog/what-is-share-of-demand
@@ -70,7 +72,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md) · 2026-09-10 (updated 2026-09-10) · HTML: https://trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors
-- [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md) · 2026-08-01 (updated 2026-08-01) · HTML: https://trackbase.ai/blog/ai-visibility-vs-seo
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (updated 2026-07-26) · HTML: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
 - [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (updated 2026-07-17) · HTML: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
@@ -78,6 +79,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Artikelen (Nederlands)
 
+- [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md) · 2026-08-01 (bijgewerkt 2026-12-16) · HTML: https://trackbase.ai/nl/blog/ai-visibility-vs-seo
+- [AI-SEO-bureau of AI-zichtbaarheidssoftware: wat loont?](https://content.trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software.md) · 2026-12-16 (bijgewerkt 2026-12-16) · HTML: https://trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (bijgewerkt 2026-12-14) · HTML: https://trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring
 - [AI-zichtbaarheid volgen over landen en talen heen](https://content.trackbase.ai/nl/blog/how-to-track-ai-visibility-across-countries-and-languages.md) · 2026-12-14 (bijgewerkt 2026-12-14) · HTML: https://trackbase.ai/nl/blog/how-to-track-ai-visibility-across-countries-and-languages
 - [Wat is Share of Demand? AI-zichtbaarheid gewogen naar prompt volume](https://content.trackbase.ai/nl/blog/what-is-share-of-demand.md) · 2026-12-14 (bijgewerkt 2026-12-14) · HTML: https://trackbase.ai/nl/blog/what-is-share-of-demand
@@ -140,7 +143,6 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md) · 2026-09-10 (bijgewerkt 2026-09-10) · HTML: https://trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors
-- [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md) · 2026-08-01 (bijgewerkt 2026-08-01) · HTML: https://trackbase.ai/nl/blog/ai-visibility-vs-seo
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md) · 2026-07-26 (bijgewerkt 2026-07-26) · HTML: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools
 - [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (bijgewerkt 2026-07-17) · HTML: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company
