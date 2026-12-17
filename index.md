@@ -8,6 +8,7 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [Found in AI is step one: converting is step two](https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md) · 2026-12-17 (updated 2026-12-17) · HTML: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md) · 2026-08-01 (updated 2026-12-16) · HTML: https://trackbase.ai/blog/ai-visibility-vs-seo
 - [AI SEO agency vs AI visibility software: which pays off?](https://content.trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software.md) · 2026-12-16 (updated 2026-12-16) · HTML: https://trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (updated 2026-12-14) · HTML: https://trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring
@@ -79,6 +80,7 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Artikelen (Nederlands)
 
+- [Gevonden in AI is stap één: converteren is stap twee](https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md) · 2026-12-17 (bijgewerkt 2026-12-17) · HTML: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md) · 2026-08-01 (bijgewerkt 2026-12-16) · HTML: https://trackbase.ai/nl/blog/ai-visibility-vs-seo
 - [AI-SEO-bureau of AI-zichtbaarheidssoftware: wat loont?](https://content.trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software.md) · 2026-12-16 (bijgewerkt 2026-12-16) · HTML: https://trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md) · 2026-08-13 (bijgewerkt 2026-12-14) · HTML: https://trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring

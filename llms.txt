@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [Found in AI is step one: converting is step two](https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md): AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about niche tools, AI answers and forms that agents can fill in.
 - [AI Visibility vs SEO: The 5 Differences That Change How You Work](https://content.trackbase.ai/blog/ai-visibility-vs-seo.md): SEO ranks pages, AI models recommend brands. The five structural differences, the metric mapping between the two, and why you still need both.
 - [AI SEO agency vs AI visibility software: which pays off?](https://content.trackbase.ai/blog/ai-seo-agency-vs-ai-visibility-software.md): Should you hire an AI SEO agency or buy AI visibility software? Compare real costs, what each does, and a simple framework to decide.
 - [How Enterprises Monitor Brand Reputation Across AI Platforms](https://content.trackbase.ai/blog/enterprise-ai-brand-reputation-monitoring.md): Prompt portfolios, response audit trails, alert routing and the Copilot blind spot: the architecture large organizations use to monitor AI answers at scale.
@@ -75,6 +76,7 @@
 
 ## Artikelen (nl-NL)
 
+- [Gevonden in AI is stap één: converteren is stap twee](https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md)
 - [AI visibility vs SEO: de 5 verschillen die je aanpak veranderen](https://content.trackbase.ai/nl/blog/ai-visibility-vs-seo.md)
 - [AI-SEO-bureau of AI-zichtbaarheidssoftware: wat loont?](https://content.trackbase.ai/nl/blog/ai-seo-agency-vs-ai-visibility-software.md)
 - [Zo monitoren grote bedrijven hun merkreputatie op AI-platformen](https://content.trackbase.ai/nl/blog/enterprise-ai-brand-reputation-monitoring.md)
