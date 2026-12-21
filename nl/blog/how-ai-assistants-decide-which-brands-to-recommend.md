@@ -8,22 +8,22 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend
 alternate_markdown: https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md
 date_published: 2026-07-26
-date_modified: 2026-07-26
+date_modified: 2026-12-21
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/1JJNMNrSQDXdAGtJYBYTQO6yk.png
-word_count: 946
-reading_time_minutes: 4
+word_count: 1115
+reading_time_minutes: 5
 ---
 
 # Hoe AI-assistants beslissen welke merken ze aanbevelen
 
 > Trainingsdata, live retrieval, autoriteit en consensus. Dit zijn de vier krachten achter elke AI-merkaanbeveling, en zo bepaal je aan welke knop je draait.
 
-*Door Levi Bouman · Gepubliceerd 2026-07-26 · Bijgewerkt 2026-07-26 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend*
+*Door Levi Bouman · Gepubliceerd 2026-07-26 · Bijgewerkt 2026-12-21 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend*
 
 Wanneer ChatGPT een merk aanbeveelt, checkt hij geen ranglijst en krijgt hij daar ook niet voor betaald. Hij voorspelt woord voor woord hoe een goed antwoord eruitziet op basis van alles wat hij heeft gelezen. Als je dat mechanisme begrijpt, gok je niet langer naar je AI-zichtbaarheid, maar werk je er gericht aan. Er spelen vier krachten mee, die elk om een eigen aanpak vragen.
 
@@ -65,6 +65,20 @@ Hier zit een vliegwieleffect in: merken die door AI worden aanbevolen, krijgen m
 ## Query-intentie bepaalt welke merken verschijnen
 
 "Beste goedkope CRM" en "beste enterprise CRM" leveren bij hetzelfde model andere merken op. Modellen lezen de toevoeging en leggen die naast de omschrijvingen in hun bronnen. Als elk artikel over jou zegt "voor kleine teams", verschijn je niet in de resultaten voor enterprise. Ongeacht wat je product echt kan. Uitzoeken welke use cases je openbare beschrijvingen ondersteunen en welke ze stilzwijgend uitsluiten, is een van de meest waardevolle taken in dit vakgebied.
+
+## Zo ontdek je welke kracht je remt
+
+Draai dezelfde tien tot twintig categorieprompts op een vast ritme en kijk naar het patroon in plaats van naar één antwoord:
+
+-   **Nooit genoemd, zelfs niet bij je eigen merknaam:** een probleem met trainingsdata of entiteitsherkenning. Modellen weten nog te weinig over je.
+
+-   **Wel genoemd door Perplexity en Google AI Overview, niet door ChatGPT:** je retrieval-voetafdruk is prima, je langetermijnvoetafdruk is dun.
+
+-   **Wel genoemd, maar vaag of met het verkeerde gebruiksdoel omschreven:** een consensusprobleem. Je eigen pagina's en externe omschrijvingen spreken elkaar tegen.
+
+-   **Concurrenten steeds op dezelfde bronnen geciteerd:** een autoriteitskloof. Op die bronnen moet jij ook een plek verdienen.
+
+Dezelfde logica geldt voor koopvragen. Wie een product zoekt, krijgt soms een antwoord uit een shoppingomgeving die draait op gestructureerde productdata in plaats van artikelen. Die route behandelen we in [hoe je producten in ChatGPT Shopping komen](https://trackbase.ai/nl/blog/how-to-get-products-shown-in-chatgpt-shopping). Tracking van dit alles begint bij €49 per maand in het [Essential-abonnement van Trackbase](https://trackbase.ai/pricing), en de [gratis AI-zichtbaarheidscheck](https://trackbase.ai/free-ai-visibility-checker) geeft zonder account een eerste beeld.
 
 ## Wat dit betekent voor je zichtbaarheid
 

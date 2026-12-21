@@ -8,28 +8,28 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend
 alternate_markdown: https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md
 date_published: 2026-07-26
-date_modified: 2026-07-26
+date_modified: 2026-12-21
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/1JJNMNrSQDXdAGtJYBYTQO6yk.png
-word_count: 870
-reading_time_minutes: 4
+word_count: 1060
+reading_time_minutes: 5
 ---
 
 # How AI Assistants Decide Which Brands to Recommend
 
 > Training data, live retrieval, authority and consensus: the four forces behind every AI brand recommendation, and which lever to pull for each.
 
-*By Levi Bouman · Published 2026-07-26 · Updated 2026-07-26 · Original article: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend*
+*By Levi Bouman · Published 2026-07-26 · Updated 2026-12-21 · Original article: https://trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend*
 
 When ChatGPT recommends a brand, it is not consulting a ranking or taking payment. It is predicting, word by word, what a good answer looks like based on everything it has read. Understanding that mechanism is the difference between guessing at AI visibility and working on it deliberately. There are four forces at play, and each one responds to different work.
 
 ## Training data sets the baseline
 
-A model\\u2019s training data is its long-term memory: a snapshot of the public web, books and forums up to its training cutoff. Brands that were widely and positively discussed in that snapshot come to mind easily, in the same way a person recommends the restaurant everyone kept mentioning last year.
+A model’s training data is its long-term memory: a snapshot of the public web, books and forums up to its training cutoff. Brands that were widely and positively discussed in that snapshot come to mind easily, in the same way a person recommends the restaurant everyone kept mentioning last year.
 
 The implication is uncomfortable but useful: your visibility today partly reflects your public footprint of one to two years ago. And the content being written about you now is the training data of the next model generation. This is the slowest lever, and the reason to start early.
 
@@ -65,6 +65,20 @@ There is a compounding effect hiding in this: brands that AI recommends get writ
 ## Query intent changes which brands surface
 
 "Best budget CRM" and "best enterprise CRM" produce different brand lists from the same model. Models read the qualifier and match it against how sources describe each brand. If every article about you says "for small teams", you will not appear in enterprise answers, whatever your actual capabilities. Auditing which use cases your public descriptions support, and which they silently exclude, is one of the highest-yield exercises in this field.
+
+## How to find out which force is holding you back
+
+Run the same ten to twenty category prompts on a schedule and look at the pattern rather than a single answer:
+
+-   **Never mentioned, even for your own brand name:** a training-data or entity problem. Models do not know enough about you yet.
+
+-   **Mentioned by Perplexity and Google AI Overview but not by ChatGPT:** your retrieval footprint is fine, your long-term footprint is thin.
+
+-   **Mentioned, but described vaguely or with the wrong use case:** a consensus problem. Your own pages and third-party descriptions disagree.
+
+-   **Competitors cited on the same sources every time:** an authority gap. Those sources are the ones to earn a place on.
+
+The same logic applies to commerce queries. When someone asks for a product to buy, the answer can come from a shopping surface that runs on structured product data instead of articles. We cover that route in [how to get your products shown in ChatGPT Shopping](https://trackbase.ai/blog/how-to-get-products-shown-in-chatgpt-shopping). Pricing for tracking all of this starts at €49 per month on [Trackbase's Essential plan](https://trackbase.ai/pricing), and the [free AI visibility checker](https://trackbase.ai/free-ai-visibility-checker) gives a first read without an account.
 
 ## What this means for improving your visibility
 
