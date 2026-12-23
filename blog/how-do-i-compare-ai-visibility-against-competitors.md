@@ -8,22 +8,22 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors
 alternate_markdown: https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md
 date_published: 2026-09-08
-date_modified: 2026-09-08
+date_modified: 2026-12-23
 author: "Bodrik Bakker"
 author_url: https://trackbase.ai/blog/author/bodrik-bakker
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/PtTAB670i9NnUPJUmQBi1JXgUM.webp
-word_count: 797
-reading_time_minutes: 4
+word_count: 1036
+reading_time_minutes: 5
 ---
 
 # How Do I Compare My AI Visibility Against Competitors?
 
 > Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
 
-*By Bodrik Bakker · Published 2026-09-08 · Updated 2026-09-08 · Original article: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors*
+*By Bodrik Bakker · Published 2026-09-08 · Updated 2026-12-23 · Original article: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors*
 
 You already know your competitors exist. What you probably do not know is which of them AI models quietly favor every time a buyer asks a category question instead of your brand name. **That gap only becomes visible once you measure it side by side, not one brand at a time.**
 
@@ -71,9 +71,31 @@ Set a fixed prompt library, rerun it on the same schedule for your brand and you
 
 This is exactly the loop [Trackbase](https://trackbase.ai/blog/why-brands-choose-trackbase-over-other-ai-visibility-tools) is built around: it tracks your brand and your named competitors across 11 AI models, calculates Share of Voice and Visibility Score for each, and turns the biggest measured gaps into a prioritized, impact-scored [action list](https://trackbase.ai/features/actions) instead of a static report. See our guide on [how to measure AI Share of Voice](https://trackbase.ai/blog/how-to-measure-ai-share-of-voice) if you want the formula behind the number.
 
-## Ready to win in AI search?
+## What does a good competitor comparison table look like?
 
-Join the brands already tracking their visibility across ChatGPT, Gemini, Claude and beyond. [Start your free trial](https://app.trackbase.ai/register) today.
+**One row per prompt cluster, one column per brand, and a clear winner for each.** Keep it small enough to read in two minutes:
+
+| Prompt cluster | Your brand | Competitor A | Competitor B | Biggest gap |
+| --- | --- | --- | --- | --- |
+| "Best \[category\] tools" | Mentioned in 3 of 20 runs | 14 of 20 | 9 of 20 | Competitor A |
+| "\[Category\] for small teams" | 8 of 20 | 5 of 20 | 11 of 20 | Competitor B |
+| "\[Category\] pricing" | 0 of 20 | 12 of 20 | 6 of 20 | Competitor A |
+
+The numbers above are an illustration of the layout, not real data. The point is that the table shows *where* you lose, which is what you act on. Use the [free AI visibility checker](https://trackbase.ai/free-ai-visibility-checker) for a first snapshot, then move to daily tracking so the table fills with trends instead of single runs.
+
+## FAQ
+
+### How many competitors should I compare against?
+
+Three to five. Fewer hides market shifts, more makes the comparison hard to act on. Pick the brands that AI models actually name for your category prompts, not only the ones you consider rivals.
+
+### Is one ChatGPT answer enough to compare brands?
+
+No. Answers are generated fresh and vary between runs and models. Repeat the same prompts on a schedule and compare rates, such as the share of runs that name each brand, rather than a single answer.
+
+### Which metric matters most?
+
+Share of Voice shows relative standing, but read it together with position and sentiment. A brand named often but always last, or described as a budget option, can still lose the buyer.
 
 ---
 

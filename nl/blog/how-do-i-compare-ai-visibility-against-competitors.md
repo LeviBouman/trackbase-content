@@ -8,22 +8,22 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors
 alternate_markdown: https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md
 date_published: 2026-09-08
-date_modified: 2026-09-08
+date_modified: 2026-12-23
 author: "Bodrik Bakker"
 author_url: https://trackbase.ai/blog/author/bodrik-bakker
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/PtTAB670i9NnUPJUmQBi1JXgUM.webp
-word_count: 854
-reading_time_minutes: 4
+word_count: 1091
+reading_time_minutes: 5
 ---
 
 # Hoe vergelijk je jouw AI-visibility met concurrenten?
 
 > Wil je je AI-visibility vergelijken met concurrenten? Dat vraagt om meer dan één gelukkige ChatGPT-prompt. Zo meet je de Share of Voice, positie en sentiment gaps écht goed.
 
-*Door Bodrik Bakker · Gepubliceerd 2026-09-08 · Bijgewerkt 2026-09-08 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors*
+*Door Bodrik Bakker · Gepubliceerd 2026-09-08 · Bijgewerkt 2026-12-23 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors*
 
 Je weet al dat je concurrenten bestaan. Wat je waarschijnlijk niet weet, is welke van hen door AI-modellen stilletjes worden bevoordeeld zodra een koper een categorievraag stelt in plaats van naar jouw merknaam te zoeken. **Dat verschil zie je pas als je het direct naast elkaar meet, en niet merk voor merk afzonderlijk.**
 
@@ -71,9 +71,31 @@ Stel een vaste prompt-bibliotheek samen, laat deze volgens een vast schema draai
 
 Dit is precies de cirkel waar [Trackbase](https://trackbase.ai/nl/blog/why-brands-choose-trackbase-over-other-ai-visibility-tools) omheen is gebouwd: het volgt jouw merk en je concurrenten over 11 verschillende AI-modellen, berekent de Share of Voice en Visibility Score voor elk merk, en vertaalt de grootste gaten in een [geprioriteerde actielijst](https://trackbase.ai/nl/features/actions) met impact-scores in plaats van een statisch rapport. Bekijk onze gids over [hoe je AI Share of Voice meet](https://trackbase.ai/nl/blog/how-to-measure-ai-share-of-voice) als je de formule achter het getal wilt weten.
 
-## Klaar om te winnen in AI-zoekopdrachten?
+## Hoe ziet een goede vergelijkingstabel eruit?
 
-Sluit je aan bij de merken die hun zichtbaarheid al bijhouden in ChatGPT, Gemini, Claude en daarbuiten. [Start vandaag nog je gratis proefperiode](https://app.trackbase.ai/nl/register).
+**Eén rij per promptcluster, één kolom per merk en per rij een duidelijke winnaar.** Houd hem klein genoeg om in twee minuten te lezen:
+
+| Promptcluster | Jouw merk | Concurrent A | Concurrent B | Grootste gat |
+| --- | --- | --- | --- | --- |
+| "Beste \[categorie\]-tools" | Genoemd in 3 van 20 runs | 14 van 20 | 9 van 20 | Concurrent A |
+| "\[Categorie\] voor kleine teams" | 8 van 20 | 5 van 20 | 11 van 20 | Concurrent B |
+| "\[Categorie\] prijzen" | 0 van 20 | 12 van 20 | 6 van 20 | Concurrent A |
+
+De getallen hierboven illustreren alleen de opzet en zijn geen echte data. Het gaat erom dat de tabel laat zien *waar* je verliest, want daar onderneem je actie. Gebruik de [gratis AI visibility checker](https://trackbase.ai/nl/free-ai-visibility-checker) voor een eerste momentopname en stap daarna over op dagelijkse tracking, zodat de tabel zich vult met trends in plaats van losse runs.
+
+## FAQ
+
+### Met hoeveel concurrenten moet ik vergelijken?
+
+Met drie tot vijf. Minder verbergt marktverschuivingen, meer maakt de vergelijking lastig om op te handelen. Kies de merken die AI-modellen daadwerkelijk noemen bij jouw categorieprompts, niet alleen de merken die jij als rivaal ziet.
+
+### Is één ChatGPT-antwoord genoeg om merken te vergelijken?
+
+Nee. Antwoorden worden steeds opnieuw gegenereerd en verschillen per run en per model. Herhaal dezelfde prompts volgens een schema en vergelijk percentages, zoals het aandeel runs waarin elk merk wordt genoemd, in plaats van één antwoord.
+
+### Welke maatstaf is het belangrijkst?
+
+Share of Voice laat de relatieve positie zien, maar lees die samen met positie en sentiment. Een merk dat vaak wordt genoemd maar altijd als laatste, of wordt omschreven als budgetoptie, kan de koper toch verliezen.
 
 ---
 

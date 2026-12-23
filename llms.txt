@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
+- [How to Track Your Brand in Google AI Overviews (2026)](https://content.trackbase.ai/blog/how-to-track-your-brand-in-google-ai-overviews.md): Which tools show whether your brand appears in Google AI Overviews? Search Console, SEO suites and AI visibility platforms compared, plus a five-step setup.
 - [How AI Assistants Decide Which Brands to Recommend](https://content.trackbase.ai/blog/how-ai-assistants-decide-which-brands-to-recommend.md): Training data, live retrieval, authority and consensus: the four forces behind every AI brand recommendation, and which lever to pull for each.
 - [How to Get Your Products Shown in ChatGPT Shopping](https://content.trackbase.ai/blog/how-to-get-products-shown-in-chatgpt-shopping.md): A practical guide to getting products into ChatGPT Shopping: crawler access, Shopify Catalog or product feeds, structured data and how to measure what ChatGPT really shows.
 - [Trackbase vs Profound: Which AI Visibility Platform Should You Choose?](https://content.trackbase.ai/blog/trackbase-vs-profound-which-ai-visibility-platform-should-you-choose.md): Comparing Trackbase and Profound for AI visibility tracking: pricing, competitor analysis, sentiment and which platform fits smaller teams and agencies best.
@@ -71,13 +73,14 @@
 - [Best AI Visibility Tools for Marketers: What Actually Matters](https://content.trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md): Most AI visibility tools promise the same thing. Here is what marketers should actually check before choosing one, from prompt-level tracking to sentiment and refresh speed.
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md): Visibility Score, Share of Voice, citations, sentiment and position: the five metrics that show whether your GEO strategy is actually working.
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md): A single ChatGPT check tells you nothing. Learn how to build a repeatable test to know if AI models actually recommend, cite, or ignore your brand.
-- [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md): We compared 15 tools that track brand visibility in ChatGPT, Gemini and Perplexity. Pricing, model coverage and honest watch outs, including for our own platform.
 - [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md): A six-step method to track your brand across ChatGPT and 10 other AI models: build a prompt library, score your visibility, and turn the results into action.
 - [9 Best Profound Alternatives for AI Visibility Tracking (2026)](https://content.trackbase.ai/blog/best-profound-alternatives.md): Profound is built for enterprise budgets. These 9 alternatives track your brand in ChatGPT, Gemini and Perplexity from 29 to 300 euros per month. Compared honestly.
 
 ## Artikelen (nl-NL)
 
+- [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
+- [Je merk volgen in Google AI Overviews: tools en aanpak (2026)](https://content.trackbase.ai/nl/blog/how-to-track-your-brand-in-google-ai-overviews.md)
 - [Hoe AI-assistants beslissen welke merken ze aanbevelen](https://content.trackbase.ai/nl/blog/how-ai-assistants-decide-which-brands-to-recommend.md)
 - [Zo krijg je je producten in ChatGPT Shopping](https://content.trackbase.ai/nl/blog/how-to-get-products-shown-in-chatgpt-shopping.md)
 - [Trackbase of Profound: welke AI visibility platform kies je?](https://content.trackbase.ai/nl/blog/trackbase-vs-profound-which-ai-visibility-platform-should-you-choose.md)
@@ -145,7 +148,6 @@
 - [De beste AI visibility tools voor marketeers: dit telt echt](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md)
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md)
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md)
-- [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md)
 - [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md)
 - [De 9 beste alternatieven voor Profound om je AI visibility tracking te meten (2026)](https://content.trackbase.ai/nl/blog/best-profound-alternatives.md)
