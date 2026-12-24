@@ -39,15 +39,15 @@ Klassieke webanalyse telt de paginaweergave en de verzending. Wat daartussen geb
 
 [Exatom](https://exatom.io) is een Belgisch platform voor formulier- en checkoutanalyse. In het kort:
 
--   [**Formulieranalyse per veld**](https://exatom.io/form-analytics/)**:** uitval, aarzeling, correcties en foutmeldingen per veld, cookieloos en gemeten met één tag.
+-   [**Formulieranalyse per veld**](https://exatom.io/nl/form-analytics/)**:** uitval, aarzeling, correcties en foutmeldingen per veld, cookieloos en gemeten met één tag.
 
--   [**Session replay**](https://exatom.io/form-session-replay/)**:** bekijk wat een bezoeker echt deed op een formulier in plaats van te gokken.
+-   [**Session replay**](https://exatom.io/nl/form-session-replay/)**:** bekijk wat een bezoeker echt deed op een formulier in plaats van te gokken.
 
--   [**Autofixes**](https://exatom.io/autofixes/)**:** technische frictie in een formulier wordt gedetecteerd, jij keurt de oplossing goed en de Exatom-tag zet hem live zonder developer.
+-   [**Autofixes**](https://exatom.io/nl/autofixes/)**:** technische frictie in een formulier wordt gedetecteerd, jij keurt de oplossing goed en de Exatom-tag zet hem live zonder developer.
 
--   [**Eureka**](https://exatom.io/eureka/)**:** een AI CRO-assistent. Je vraagt in gewone taal welk veld de meeste leads kost, en Eureka antwoordt vanuit je live formulierdata en stelt een oplossing voor.
+-   [**Eureka**](https://exatom.io/nl/eureka/)**:** een AI CRO-assistent. Je vraagt in gewone taal welk veld de meeste leads kost, en Eureka antwoordt vanuit je live formulierdata en stelt een oplossing voor.
 
--   [**MCP en WebMCP**](https://exatom.io/webmcp/)**:** met de Exatom [MCP](https://trackbase.ai/nl/glossary/model-context-protocol)\-server stel je vragen over je formulierdata vanuit Claude, ChatGPT of Copilot, en WebMCP maakt formulieren leesbaar voor AI-agents.
+-   [**MCP en WebMCP**](https://exatom.io/nl/webmcp/)**:** met de Exatom [MCP](https://trackbase.ai/nl/glossary/model-context-protocol)\-server stel je vragen over je formulierdata vanuit Claude, ChatGPT of Copilot, en WebMCP maakt formulieren leesbaar voor AI-agents.
 
 Exatom is ook partner van Clarius AI, het Nederlandse GEO-bureau achter Trackbase, en daarom kennen we het product goed. Dat is een disclosure, geen verkooppraatje: de lessen hieronder gelden voor elke SaaS.
 
@@ -110,7 +110,7 @@ Lees hoe [Exatom](https://exatom.io) frictie in formulieren en checkouts vindt e
 
 ### Hoe zie ik in welk formulierveld bezoekers afhaken?
 
-Analyse op paginaniveau toont alleen de weergave en de verzending van het formulier, dus je moet per veld meten. De [formulieranalyse van Exatom](https://exatom.io/form-analytics/) toont uitval, aarzeling, correcties en foutmeldingen per veld, zodat je ziet waar bezoekers afhaken en wat je als eerste moet oplossen.
+Analyse op paginaniveau toont alleen de weergave en de verzending van het formulier, dus je moet per veld meten. De [formulieranalyse van Exatom](https://exatom.io/nl/form-analytics/) toont uitval, aarzeling, correcties en foutmeldingen per veld, zodat je ziet waar bezoekers afhaken en wat je als eerste moet oplossen.
 
 ### Waarom is conversie belangrijk voor AI-zichtbaarheid?
 
@@ -118,7 +118,7 @@ Zichtbaarheid loont pas als bezoekers actie ondernemen. Bezoekers uit AI-assiste
 
 ### Kunnen AI-agents echt mijn formulieren invullen?
 
-Vroege versies proberen het al, met wisselend resultaat omdat formulieren voor mensen zijn gebouwd. Duidelijke labels, behulpzame foutmeldingen, juiste inputtypes en standaarden zoals WebMCP maken het veel waarschijnlijker dat een assistent de taak afrondt. [WebMCP van Exatom](https://exatom.io/webmcp/) vertelt de assistent welke velden er zijn, welke verplicht zijn en wat erin hoort.
+Vroege versies proberen het al, met wisselend resultaat omdat formulieren voor mensen zijn gebouwd. Duidelijke labels, behulpzame foutmeldingen, juiste inputtypes en standaarden zoals WebMCP maken het veel waarschijnlijker dat een assistent de taak afrondt. [WebMCP van Exatom](https://exatom.io/nl/webmcp/) vertelt de assistent welke velden er zijn, welke verplicht zijn en wat erin hoort.
 
 ### Wat moet een gespecialiseerde SaaS-tool eerst doen om door AI genoemd te worden?
 
