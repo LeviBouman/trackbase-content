@@ -1,6 +1,6 @@
 ---
 title: "Found in AI is step one: converting is step two"
-description: "AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about niche tools, AI answers and forms that agents can fill in."
+description: "AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about specialised tools, AI answers and forms that agents can fill in."
 canonical: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom
 markdown: https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md
 language: en
@@ -8,26 +8,26 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom
 alternate_markdown: https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md
 date_published: 2026-12-17
-date_modified: 2026-12-17
+date_modified: 2026-12-24
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/zvNpNYmUsGs99O7Y0zyXVfXzJ5I.png
-word_count: 1172
-reading_time_minutes: 5
+word_count: 1295
+reading_time_minutes: 6
 ---
 
 # Found in AI is step one: converting is step two
 
-> AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about niche tools, AI answers and forms that agents can fill in.
+> AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about specialised tools, AI answers and forms that agents can fill in.
 
-*By Levi Bouman · Published 2026-12-17 · Updated 2026-12-17 · Original article: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom*
+*By Levi Bouman · Published 2026-12-17 · Updated 2026-12-24 · Original article: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom*
 
 Being found in AI answers is step one; converting the visitor is step two. A prospect who arrives from ChatGPT can still abandon your form, and [AI visibility](https://trackbase.ai/glossary/ai-visibility) tracking alone will not show you that. Trackbase shows which questions and sources bring traffic, and [Exatom](https://exatom.io) shows which form field loses that traffic. Together they cover the whole funnel.
 
-This story has no vanity numbers on purpose. It is about how the two halves fit together, using Exatom as a worked example of a niche tool that has to stand out in AI answers.
+This story has no vanity numbers on purpose. It is about how the two halves fit together, using Exatom as a worked example of a specialised tool that has to stand out in AI answers. Exatom is relevant for any business with forms or a checkout, and it focuses on one specific part of the funnel: the form, the moment of converting.
 
 ## The funnel does not end at the AI answer
 
@@ -39,23 +39,23 @@ Classic web analytics counts the page view and the submit. What happens in betwe
 
 [Exatom](https://exatom.io) is a Belgian form and checkout analytics platform. In short:
 
--   **Form analytics per field:** drop-off, hesitation, corrections and errors for every field, cookieless and measured through one tag.
+-   [**Form analytics per field**](https://exatom.io/form-analytics/)**:** drop-off, hesitation, corrections and errors for every field, cookieless and measured through one tag.
 
--   **Session replay:** watch what a visitor actually did on a form instead of guessing.
+-   [**Session replay**](https://exatom.io/form-session-replay/)**:** watch what a visitor actually did on a form instead of guessing.
 
--   **Autofixes:** technical friction in a form is detected, you approve the fix and the Exatom tag deploys it without a developer.
+-   [**Autofixes**](https://exatom.io/autofixes/)**:** technical friction in a form is detected, you approve the fix and the Exatom tag deploys it without a developer.
 
--   **Eureka:** an AI CRO assistant. You ask in plain language which field costs you the most leads, and it answers from your live form data and drafts a fix.
+-   [**Eureka**](https://exatom.io/eureka/)**:** an AI CRO assistant. You ask in plain language which field costs you the most leads, and it answers from your live form data and drafts a fix.
 
--   [**MCP**](https://trackbase.ai/glossary/model-context-protocol) **and WebMCP:** the Exatom MCP server lets you ask about your form data from Claude, ChatGPT or Copilot, and WebMCP makes forms readable for [AI agents](https://trackbase.ai/glossary/ai-agents).
+-   [**MCP and WebMCP**](https://exatom.io/webmcp/)**:** the Exatom [MCP](https://trackbase.ai/glossary/model-context-protocol) server lets you ask about your form data from Claude, ChatGPT or Copilot, and WebMCP makes forms readable for [AI agents](https://trackbase.ai/glossary/ai-agents).
 
 Exatom is also a partner of Clarius AI, the Dutch [GEO](https://trackbase.ai/glossary/generative-engine-optimization) agency behind Trackbase, which is why we know the product well. That is disclosure, not a sales pitch: the lessons below apply to any SaaS.
 
-## The challenge of a niche tool in AI answers
+## The challenge of a specialised tool in AI answers
 
-In a small category, AI decides for itself who gets named. Usually that is a handful of well-known brands and a few list articles. Everyone else is invisible, however good the product is.
+A specialised tool does one part of the funnel in depth, for a broad group of businesses. When someone asks about that part, AI decides for itself who gets named. Usually that is a handful of well-known brands and a few list articles. Everyone else is invisible, however good the product is.
 
-Two patterns stand out when you track a niche like form analytics:
+Two patterns stand out when you track a specialised topic like form analytics:
 
 -   **The difference per model can be large.** One assistant names your tool in the first sentence, another leaves it out entirely for the same question. A single spot check tells you very little, which is why tracking per model matters. See [how to know if AI recommends your products or services](https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services).
 
@@ -108,17 +108,21 @@ Read how [Exatom](https://exatom.io) finds and fixes friction in forms and check
 
 ## FAQ
 
+### How do I see which form field visitors drop off on?
+
+Page-level analytics only shows the form view and the submit, so you need to measure per field. [Exatom's form analytics](https://exatom.io/form-analytics/) shows drop-off, hesitation, corrections and errors for every field, so you can see where visitors leave and what to fix first.
+
 ### Why does conversion matter for AI visibility?
 
 Visibility only pays off when visitors act. Visitors from AI assistants tend to arrive with a clear question, so a form that loses them wastes the hardest part of the work: getting recommended.
 
 ### Can AI agents really fill in my forms?
 
-Early versions already try, with mixed results because forms are built for humans. Clear labels, helpful errors, proper input types and standards such as WebMCP make it far more likely that an assistant completes the task.
+Early versions already try, with mixed results because forms are built for humans. Clear labels, helpful errors, proper input types and standards such as WebMCP make it far more likely that an assistant completes the task. [Exatom's WebMCP](https://exatom.io/webmcp/) tells the assistant which fields exist, which are required and what belongs in them.
 
-### What should a niche SaaS do first to get named by AI?
+### What should a specialised SaaS tool do first to get named by AI?
 
-Check which comparison pages and list articles your category's answers rely on, get listed there, complete your review-platform profiles, and track your presence per model rather than relying on one test.
+Check which comparison pages and list articles the answers in your field rely on, get listed there, complete your review-platform profiles, and track your presence per model rather than relying on one test.
 
 ---
 

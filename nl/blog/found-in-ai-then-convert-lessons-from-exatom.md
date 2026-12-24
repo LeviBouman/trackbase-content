@@ -1,6 +1,6 @@
 ---
 title: "Gevonden in AI is stap één: converteren is stap twee"
-description: "AI-zichtbaarheid en formulierconversie zijn twee helften van dezelfde funnel. Wat we leerden van Exatom over niche-tools, AI-antwoorden en formulieren die agents kunnen invullen."
+description: "AI-zichtbaarheid en formulierconversie zijn twee helften van dezelfde funnel. Wat we leerden van Exatom over gespecialiseerde tools, AI-antwoorden en formulieren die agents kunnen invullen."
 canonical: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom
 markdown: https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md
 language: nl-NL
@@ -8,26 +8,26 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom
 alternate_markdown: https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md
 date_published: 2026-12-17
-date_modified: 2026-12-17
+date_modified: 2026-12-24
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/zvNpNYmUsGs99O7Y0zyXVfXzJ5I.png
-word_count: 1105
-reading_time_minutes: 5
+word_count: 1229
+reading_time_minutes: 6
 ---
 
 # Gevonden in AI is stap één: converteren is stap twee
 
-> AI-zichtbaarheid en formulierconversie zijn twee helften van dezelfde funnel. Wat we leerden van Exatom over niche-tools, AI-antwoorden en formulieren die agents kunnen invullen.
+> AI-zichtbaarheid en formulierconversie zijn twee helften van dezelfde funnel. Wat we leerden van Exatom over gespecialiseerde tools, AI-antwoorden en formulieren die agents kunnen invullen.
 
-*Door Levi Bouman · Gepubliceerd 2026-12-17 · Bijgewerkt 2026-12-17 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom*
+*Door Levi Bouman · Gepubliceerd 2026-12-17 · Bijgewerkt 2026-12-24 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom*
 
 Gevonden worden in AI-antwoorden is stap één; de bezoeker laten converteren is stap twee. Een prospect die via ChatGPT binnenkomt, kan alsnog op je formulier afhaken, en AI-zichtbaarheid alleen laat dat niet zien. Trackbase toont welke vragen en bronnen verkeer opleveren, en [Exatom](https://exatom.io) toont op welk formulierveld dat verkeer afhaakt. Samen dekken ze de hele funnel.
 
-Dit verhaal bevat bewust geen cijfers om mee te pronken. Het gaat over hoe de twee helften in elkaar passen, met Exatom als voorbeeld van een niche-tool die in AI-antwoorden moet opvallen.
+Dit verhaal bevat bewust geen cijfers om mee te pronken. Het gaat over hoe de twee helften in elkaar passen, met Exatom als voorbeeld van een gespecialiseerde tool die in AI-antwoorden moet opvallen. Exatom is relevant voor elk bedrijf met formulieren of een checkout en richt zich op één specifiek deel van de funnel: het formulier, het moment van converteren.
 
 ## De funnel stopt niet bij het AI-antwoord
 
@@ -39,23 +39,23 @@ Klassieke webanalyse telt de paginaweergave en de verzending. Wat daartussen geb
 
 [Exatom](https://exatom.io) is een Belgisch platform voor formulier- en checkoutanalyse. In het kort:
 
--   **Formulieranalyse per veld:** uitval, aarzeling, correcties en foutmeldingen per veld, cookieloos en gemeten met één tag.
+-   [**Formulieranalyse per veld**](https://exatom.io/form-analytics/)**:** uitval, aarzeling, correcties en foutmeldingen per veld, cookieloos en gemeten met één tag.
 
--   **Session replay:** bekijk wat een bezoeker echt deed op een formulier in plaats van te gokken.
+-   [**Session replay**](https://exatom.io/form-session-replay/)**:** bekijk wat een bezoeker echt deed op een formulier in plaats van te gokken.
 
--   **Autofixes:** technische frictie in een formulier wordt gedetecteerd, jij keurt de oplossing goed en de Exatom-tag zet hem live zonder developer.
+-   [**Autofixes**](https://exatom.io/autofixes/)**:** technische frictie in een formulier wordt gedetecteerd, jij keurt de oplossing goed en de Exatom-tag zet hem live zonder developer.
 
--   **Eureka:** een AI CRO-assistent. Je vraagt in gewone taal welk veld de meeste leads kost, en Eureka antwoordt vanuit je live formulierdata en stelt een oplossing voor.
+-   [**Eureka**](https://exatom.io/eureka/)**:** een AI CRO-assistent. Je vraagt in gewone taal welk veld de meeste leads kost, en Eureka antwoordt vanuit je live formulierdata en stelt een oplossing voor.
 
--   [**MCP**](https://trackbase.ai/nl/glossary/model-context-protocol) **en WebMCP:** met de Exatom MCP-server stel je vragen over je formulierdata vanuit Claude, ChatGPT of Copilot, en WebMCP maakt formulieren leesbaar voor AI-agents.
+-   [**MCP en WebMCP**](https://exatom.io/webmcp/)**:** met de Exatom [MCP](https://trackbase.ai/nl/glossary/model-context-protocol)\-server stel je vragen over je formulierdata vanuit Claude, ChatGPT of Copilot, en WebMCP maakt formulieren leesbaar voor AI-agents.
 
 Exatom is ook partner van Clarius AI, het Nederlandse GEO-bureau achter Trackbase, en daarom kennen we het product goed. Dat is een disclosure, geen verkooppraatje: de lessen hieronder gelden voor elke SaaS.
 
-## De uitdaging van een niche-tool in AI
+## De uitdaging van een gespecialiseerde tool in AI
 
-In een kleine categorie bepaalt AI zelf wie genoemd wordt. Meestal zijn dat een paar bekende namen en een paar lijstartikelen. De rest is onzichtbaar, hoe goed het product ook is.
+Een gespecialiseerde tool pakt één deel van de funnel grondig aan, voor een brede groep bedrijven. Vraagt iemand naar dat deel, dan bepaalt AI zelf wie genoemd wordt. Meestal zijn dat een paar bekende namen en een paar lijstartikelen. De rest is onzichtbaar, hoe goed het product ook is.
 
-Twee patronen vallen op als je een niche als formulieranalyse volgt:
+Twee patronen vallen op als je een specialistisch onderwerp als formulieranalyse volgt:
 
 -   **Het verschil per model kan groot zijn.** Het ene model noemt je tool in de eerste zin, het andere laat hem bij dezelfde vraag helemaal weg. Eén steekproef zegt weinig, daarom is meten per model belangrijk. Lees [hoe je weet of AI je producten of diensten aanbeveelt](https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services).
 
@@ -108,17 +108,21 @@ Lees hoe [Exatom](https://exatom.io) frictie in formulieren en checkouts vindt e
 
 ## FAQ
 
+### Hoe zie ik in welk formulierveld bezoekers afhaken?
+
+Analyse op paginaniveau toont alleen de weergave en de verzending van het formulier, dus je moet per veld meten. De [formulieranalyse van Exatom](https://exatom.io/form-analytics/) toont uitval, aarzeling, correcties en foutmeldingen per veld, zodat je ziet waar bezoekers afhaken en wat je als eerste moet oplossen.
+
 ### Waarom is conversie belangrijk voor AI-zichtbaarheid?
 
 Zichtbaarheid loont pas als bezoekers actie ondernemen. Bezoekers uit AI-assistenten komen vaak met een duidelijke vraag, dus een formulier dat ze verliest verspilt het moeilijkste deel van het werk: aanbevolen worden.
 
 ### Kunnen AI-agents echt mijn formulieren invullen?
 
-Vroege versies proberen het al, met wisselend resultaat omdat formulieren voor mensen zijn gebouwd. Duidelijke labels, behulpzame foutmeldingen, juiste inputtypes en standaarden zoals WebMCP maken het veel waarschijnlijker dat een assistent de taak afrondt.
+Vroege versies proberen het al, met wisselend resultaat omdat formulieren voor mensen zijn gebouwd. Duidelijke labels, behulpzame foutmeldingen, juiste inputtypes en standaarden zoals WebMCP maken het veel waarschijnlijker dat een assistent de taak afrondt. [WebMCP van Exatom](https://exatom.io/webmcp/) vertelt de assistent welke velden er zijn, welke verplicht zijn en wat erin hoort.
 
-### Wat moet een niche-SaaS eerst doen om door AI genoemd te worden?
+### Wat moet een gespecialiseerde SaaS-tool eerst doen om door AI genoemd te worden?
 
-Kijk op welke vergelijkingspagina's en lijstartikelen de antwoorden in je categorie leunen, laat je daar opnemen, maak je profielen op reviewplatforms compleet en meet je aanwezigheid per model in plaats van op één test te vertrouwen.
+Kijk op welke vergelijkingspagina's en lijstartikelen de antwoorden in je vakgebied leunen, laat je daar opnemen, maak je profielen op reviewplatforms compleet en meet je aanwezigheid per model in plaats van op één test te vertrouwen.
 
 ---
 
