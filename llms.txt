@@ -4,6 +4,8 @@
 
 ## Articles
 
+- [Best AI Visibility Tools for Marketers: What Actually Matters](https://content.trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md): Most AI visibility tools promise the same thing. Here is what marketers should actually check before choosing one, from prompt-level tracking to sentiment and refresh speed.
+- [Rank Tracker vs AI Visibility Tool: What Your SEO Team Needs](https://content.trackbase.ai/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs.md): Do SEO teams need a separate AI visibility tool next to their rank tracker? The differences, three options with prices, and a 14-day test to decide.
 - [Found in AI is step one: converting is step two](https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md): AI visibility and form conversion are two halves of one funnel. What we learned from Exatom about specialised tools, AI answers and forms that agents can fill in.
 - [How Do I Compare My AI Visibility Against Competitors?](https://content.trackbase.ai/blog/how-do-i-compare-ai-visibility-against-competitors.md): Comparing AI visibility to competitors takes more than one lucky ChatGPT answer. Here is how to measure Share of Voice, position and sentiment gaps properly.
 - [How to Track Your Brand in Google AI Overviews (2026)](https://content.trackbase.ai/blog/how-to-track-your-brand-in-google-ai-overviews.md): Which tools show whether your brand appears in Google AI Overviews? Search Console, SEO suites and AI visibility platforms compared, plus a five-step setup.
@@ -70,7 +72,6 @@
 - [How Can Brands Influence Recommendations Made by AI Assistants?](https://content.trackbase.ai/blog/how-can-brands-influence-ai-recommendations.md): You cannot buy your way into an AI recommendation. Here is how training data, retrieval, source authority and consensus actually shape whether a model recommends your brand.
 - [What Software Can Help Me Track Rankings in AI Search Engines?](https://content.trackbase.ai/blog/best-software-to-track-rankings-in-ai-search-engines.md): Semrush and Ahrefs were not built to watch what ChatGPT says about you. Here is what AI rank tracking software actually needs: multi-model coverage, citation tracking and daily refresh.
 - [How to Use the Trackbase MCP in Claude: 12 Workflows With Prompts to Copy](https://content.trackbase.ai/blog/how-to-use-the-trackbase-mcp-in-claude.md): Connect Trackbase to Claude with MCP and ask your AI visibility data anything. 12 practical workflows, from competitor gaps to cited sources, with prompts.
-- [Best AI Visibility Tools for Marketers: What Actually Matters](https://content.trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md): Most AI visibility tools promise the same thing. Here is what marketers should actually check before choosing one, from prompt-level tracking to sentiment and refresh speed.
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md): Visibility Score, Share of Voice, citations, sentiment and position: the five metrics that show whether your GEO strategy is actually working.
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md): A single ChatGPT check tells you nothing. Learn how to build a repeatable test to know if AI models actually recommend, cite, or ignore your brand.
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md): We compared 15 tools that track brand visibility in ChatGPT, Gemini and Perplexity. Pricing, model coverage and honest watch outs, including for our own platform.
@@ -79,6 +80,8 @@
 
 ## Artikelen (nl-NL)
 
+- [De beste AI visibility tools voor marketeers: dit telt echt](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md)
+- [Rank tracker vs AI-zichtbaarheidstool: wat je SEO-team nodig heeft](https://content.trackbase.ai/nl/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs.md)
 - [Gevonden in AI is stap één: converteren is stap twee](https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md)
 - [Hoe vergelijk je jouw AI-visibility met concurrenten?](https://content.trackbase.ai/nl/blog/how-do-i-compare-ai-visibility-against-competitors.md)
 - [Je merk volgen in Google AI Overviews: tools en aanpak (2026)](https://content.trackbase.ai/nl/blog/how-to-track-your-brand-in-google-ai-overviews.md)
@@ -145,7 +148,6 @@
 - [Hoe beïnvloed je als merk de aanbevelingen van AI-assistants?](https://content.trackbase.ai/nl/blog/how-can-brands-influence-ai-recommendations.md)
 - [Welke software helpt je rankings in AI-zoekmachines te tracken?](https://content.trackbase.ai/nl/blog/best-software-to-track-rankings-in-ai-search-engines.md)
 - [Zo gebruik je de Trackbase MCP in Claude: 12 workflows met prompts om te kopiëren](https://content.trackbase.ai/nl/blog/how-to-use-the-trackbase-mcp-in-claude.md)
-- [De beste AI visibility tools voor marketeers: dit telt echt](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md)
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md)
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md)
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md)
