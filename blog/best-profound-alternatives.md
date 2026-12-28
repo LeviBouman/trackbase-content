@@ -8,14 +8,14 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/best-profound-alternatives
 alternate_markdown: https://content.trackbase.ai/nl/blog/best-profound-alternatives.md
 date_published: 2026-07-14
-date_modified: 2026-07-14
+date_modified: 2026-12-28
 author: "Bodrik Bakker"
 author_url: https://trackbase.ai/blog/author/bodrik-bakker
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/BPSY0GeldifgFFxGzWfTkm8.png
-word_count: 1128
+word_count: 1095
 reading_time_minutes: 5
 ---
 
@@ -23,9 +23,7 @@ reading_time_minutes: 5
 
 > Profound is built for enterprise budgets. These 9 alternatives track your brand in ChatGPT, Gemini and Perplexity from 29 to 300 euros per month. Compared honestly.
 
-*By Bodrik Bakker · Published 2026-07-14 · Updated 2026-07-14 · Original article: https://trackbase.ai/blog/best-profound-alternatives*
-
-Profound more or less defined the AI visibility category, and for enterprise teams it remains a strong product. It is also custom-priced at a level most companies cannot justify, which is why "Profound alternatives" became a search of its own. We build one of those alternatives, so the disclosure is right here at the top: Trackbase is ours, it opens this list, and every entry says what Profound still does better.
+*By Bodrik Bakker · Published 2026-07-14 · Updated 2026-12-28 · Original article: https://trackbase.ai/blog/best-profound-alternatives*
 
 ## Why teams look for an alternative
 
@@ -51,9 +49,9 @@ Three reasons come back in almost every conversation we have:
 
 **What it is:** a daily AI visibility platform that tracks your prompts across 11 models, including Google AI Overview, Google AI Mode and Copilot, and reports Visibility Score, Share of Voice, sentiment, competitor rankings and cited sources. [Crawler analytics](https://trackbase.ai/features/crawler-analytics) show which AI bots read your site, and the ChatGPT Shopping module tracks product positions, prices and tags in shopping carousels.
 
--   **AI engines tracked:** 11
+-   **AI engines tracked:** 3 on Essential (ChatGPT, Gemini, Perplexity), all 11 on Professional
 
--   **Pricing:** [from €49](https://trackbase.ai/pricing)/month, 14-day free trial
+-   **Pricing:** [Essential €49/month, Professional €199/month](https://trackbase.ai/pricing) (excl. VAT), 14-day free trial; Enterprise / Agency on request
 
 -   **What sets it apart:** shopping-carousel tracking and server-side crawler analytics at an SMB price. Data hosted in the EU.
 
@@ -183,7 +181,7 @@ Conversation-volume estimates (how often prompts are actually asked), agent anal
 
 ### Which alternative covers the most AI platforms?
 
-Trackbase tracks 11 models, which is the widest coverage on this list. Most alternatives cover four to six.
+Trackbase tracks up to 11 models on the Professional plan (Essential covers ChatGPT, Gemini and Perplexity), which is the widest coverage on this list. Most alternatives cover four to six, so compare on the plan you would actually buy.
 
 ### Can I switch tools without losing my history?
 

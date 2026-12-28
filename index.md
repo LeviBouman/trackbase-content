@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [9 Best Profound Alternatives for AI Visibility Tracking (2026)](https://content.trackbase.ai/blog/best-profound-alternatives.md) · 2026-07-14 (updated 2026-12-28) · HTML: https://trackbase.ai/blog/best-profound-alternatives
+- [Best GEO Tools in 2026: Five Jobs, Five Types of Tool](https://content.trackbase.ai/blog/best-geo-tools-2026-five-jobs-five-types-of-tool.md) · 2026-12-28 (updated 2026-12-28) · HTML: https://trackbase.ai/blog/best-geo-tools-2026-five-jobs-five-types-of-tool
 - [Best AI Visibility Tools for Marketers: What Actually Matters](https://content.trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md) · 2026-09-14 (updated 2026-12-25) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters
 - [Rank Tracker vs AI Visibility Tool: What Your SEO Team Needs](https://content.trackbase.ai/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs.md) · 2026-12-25 (updated 2026-12-25) · HTML: https://trackbase.ai/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs
 - [Found in AI is step one: converting is step two](https://content.trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom.md) · 2026-12-17 (updated 2026-12-24) · HTML: https://trackbase.ai/blog/found-in-ai-then-convert-lessons-from-exatom
@@ -80,10 +82,11 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
 - [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (updated 2026-07-17) · HTML: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
-- [9 Best Profound Alternatives for AI Visibility Tracking (2026)](https://content.trackbase.ai/blog/best-profound-alternatives.md) · 2026-07-14 (updated 2026-07-14) · HTML: https://trackbase.ai/blog/best-profound-alternatives
 
 ## Artikelen (Nederlands)
 
+- [De 9 beste alternatieven voor Profound om je AI visibility tracking te meten (2026)](https://content.trackbase.ai/nl/blog/best-profound-alternatives.md) · 2026-07-14 (bijgewerkt 2026-12-28) · HTML: https://trackbase.ai/nl/blog/best-profound-alternatives
+- [Beste GEO-tools in 2026: vijf taken, vijf soorten tools](https://content.trackbase.ai/nl/blog/best-geo-tools-2026-five-jobs-five-types-of-tool.md) · 2026-12-28 (bijgewerkt 2026-12-28) · HTML: https://trackbase.ai/nl/blog/best-geo-tools-2026-five-jobs-five-types-of-tool
 - [De beste AI visibility tools voor marketeers: dit telt echt](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md) · 2026-09-14 (bijgewerkt 2026-12-25) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters
 - [Rank tracker vs AI-zichtbaarheidstool: wat je SEO-team nodig heeft](https://content.trackbase.ai/nl/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs.md) · 2026-12-25 (bijgewerkt 2026-12-25) · HTML: https://trackbase.ai/nl/blog/rank-tracker-vs-ai-visibility-tool-what-your-seo-team-needs
 - [Gevonden in AI is stap één: converteren is stap twee](https://content.trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom.md) · 2026-12-17 (bijgewerkt 2026-12-24) · HTML: https://trackbase.ai/nl/blog/found-in-ai-then-convert-lessons-from-exatom
@@ -156,4 +159,3 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools
 - [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (bijgewerkt 2026-07-17) · HTML: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company
-- [De 9 beste alternatieven voor Profound om je AI visibility tracking te meten (2026)](https://content.trackbase.ai/nl/blog/best-profound-alternatives.md) · 2026-07-14 (bijgewerkt 2026-07-14) · HTML: https://trackbase.ai/nl/blog/best-profound-alternatives
