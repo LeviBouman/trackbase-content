@@ -8,14 +8,14 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
 alternate_markdown: https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md
 date_published: 2026-07-17
-date_modified: 2026-07-17
+date_modified: 2026-12-30
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/Oiwzqo9nTYlX0NYeqVkv7kfstM.png
-word_count: 1502
+word_count: 1566
 reading_time_minutes: 7
 ---
 
@@ -23,7 +23,7 @@ reading_time_minutes: 7
 
 > Zo meet je de zichtbaarheid van je merk in ChatGPT en 10 andere AI-modellen in zes stappen. Bouw je eigen library met prompts, meet je share of voice en kom direct in actie.
 
-*Door Levi Bouman · Gepubliceerd 2026-07-17 · Bijgewerkt 2026-07-17 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company*
+*Door Levi Bouman · Gepubliceerd 2026-07-17 · Bijgewerkt 2026-12-30 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company*
 
 Ergens vandaag stelde een potentiële klant ChatGPT een vraag die jij dolgraag had willen beantwoorden. Het model noemde een paar merken. Misschien de jouwe, waarschijnlijk niet. In deze gids lees je hoe je daarachter komt, en hoe je tracking opzet om te zien of het de goede kant op gaat.
 
@@ -75,7 +75,7 @@ Dat is waar automatisering helpt. Een tracking platform voert elke prompt dageli
 
 Alleen antwoorden lezen is geen meten. Gebruik een vast scoringsmodel zodat week 12 vergelijkbaar is met week 1. De belangrijkste statistiek:
 
-**AI** [**Visibility Score**](https://trackbase.ai/nl/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different) **= (prompts waarin je merk verschijnt ÷ totaal aantal getrackte prompts) × 100**
+**AI** [**Visibility Score**](https://trackbase.ai/nl/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different) **\= (prompts waarin je merk verschijnt ÷ totaal aantal getrackte prompts) × 100**
 
 Als je 25 prompts trackt en je verschijnt in 4 antwoorden, is je visibility 16 procent. Registreer daarnaast het volgende:
 
@@ -146,6 +146,10 @@ Een ranking is een positie in een lijst met links. Een AI-antwoord is een sameng
 ### Hoeveel prompts moet ik tracken?
 
 Twintig tot dertig is voor de meeste mkb-bedrijven voldoende. Onder de vijftien prompts schommelen je gemiddelden te veel door één afwijkend antwoord. Honderden prompts zijn pas zinvol voor grote corporate merken met veel verschillende productlijnen.
+
+### Geldt dit ook voor ChatGPT Ads?
+
+Nee. Deze gids meet organische antwoorden. Adverteer je ook binnen ChatGPT, meet die advertenties dan apart met Ads Manager, de OpenAI Pixel en je eigen analytics, en vergelijk de resultaten met je organische zichtbaarheid voor dezelfde prompts. Onze gids over [ChatGPT Ads-resultaten meten](https://trackbase.ai/nl/blog/how-to-measure-chatgpt-ads-performance) loopt dat stap voor stap door, en de [ChatGPT Ads-feature](https://trackbase.ai/nl/features/chatgpt-ads) toont beide op één plek.
 
 ### Wanneer moet ik overstappen van een spreadsheet naar een tool?
 

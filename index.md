@@ -8,6 +8,8 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 
 ## Articles (English)
 
+- [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (updated 2026-12-30) · HTML: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
+- [How to Measure ChatGPT Ads Performance (Step by Step)](https://content.trackbase.ai/blog/how-to-measure-chatgpt-ads-performance.md) · 2026-12-30 (updated 2026-12-30) · HTML: https://trackbase.ai/blog/how-to-measure-chatgpt-ads-performance
 - [9 Best Profound Alternatives for AI Visibility Tracking (2026)](https://content.trackbase.ai/blog/best-profound-alternatives.md) · 2026-07-14 (updated 2026-12-28) · HTML: https://trackbase.ai/blog/best-profound-alternatives
 - [Best GEO Tools in 2026: Five Jobs, Five Types of Tool](https://content.trackbase.ai/blog/best-geo-tools-2026-five-jobs-five-types-of-tool.md) · 2026-12-28 (updated 2026-12-28) · HTML: https://trackbase.ai/blog/best-geo-tools-2026-five-jobs-five-types-of-tool
 - [Best AI Visibility Tools for Marketers: What Actually Matters](https://content.trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md) · 2026-09-14 (updated 2026-12-25) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools-for-marketers-what-actually-matters
@@ -81,10 +83,11 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [The 5 GEO Metrics That Actually Matter for AI Search Visibility](https://content.trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md) · 2026-09-10 (updated 2026-09-10) · HTML: https://trackbase.ai/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility
 - [How Do I Know If AI Tools Are Recommending My Products or Services?](https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (updated 2026-09-08) · HTML: https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [15 Best AI Visibility Tools in 2026 (Tested and Compared)](https://content.trackbase.ai/blog/best-ai-visibility-tools.md) · 2026-07-20 (updated 2026-07-20) · HTML: https://trackbase.ai/blog/best-ai-visibility-tools
-- [How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide](https://content.trackbase.ai/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (updated 2026-07-17) · HTML: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company
 
 ## Artikelen (Nederlands)
 
+- [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (bijgewerkt 2026-12-30) · HTML: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company
+- [ChatGPT Ads-resultaten meten: stap voor stap](https://content.trackbase.ai/nl/blog/how-to-measure-chatgpt-ads-performance.md) · 2026-12-30 (bijgewerkt 2026-12-30) · HTML: https://trackbase.ai/nl/blog/how-to-measure-chatgpt-ads-performance
 - [De 9 beste alternatieven voor Profound om je AI visibility tracking te meten (2026)](https://content.trackbase.ai/nl/blog/best-profound-alternatives.md) · 2026-07-14 (bijgewerkt 2026-12-28) · HTML: https://trackbase.ai/nl/blog/best-profound-alternatives
 - [Beste GEO-tools in 2026: vijf taken, vijf soorten tools](https://content.trackbase.ai/nl/blog/best-geo-tools-2026-five-jobs-five-types-of-tool.md) · 2026-12-28 (bijgewerkt 2026-12-28) · HTML: https://trackbase.ai/nl/blog/best-geo-tools-2026-five-jobs-five-types-of-tool
 - [De beste AI visibility tools voor marketeers: dit telt echt](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters.md) · 2026-09-14 (bijgewerkt 2026-12-25) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools-for-marketers-what-actually-matters
@@ -158,4 +161,3 @@ Plain-markdown mirrors of every article published on https://trackbase.ai/blog, 
 - [De 5 GEO-metrics die echt tellen voor je AI-zoekvisibiliteit](https://content.trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility.md) · 2026-09-10 (bijgewerkt 2026-09-10) · HTML: https://trackbase.ai/nl/blog/the-5-geo-metrics-that-actually-matter-for-ai-search-visibility
 - [Hoe weet je of AI-tools jouw producten of diensten aanbevelen?](https://content.trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md) · 2026-09-08 (bijgewerkt 2026-09-08) · HTML: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 - [De 15 beste AI-visibility-tools in 2026 (getest en vergeleken)](https://content.trackbase.ai/nl/blog/best-ai-visibility-tools.md) · 2026-07-20 (bijgewerkt 2026-07-20) · HTML: https://trackbase.ai/nl/blog/best-ai-visibility-tools
-- [Zo volg je wat ChatGPT over jouw bedrijf zegt: de complete gids voor 2026](https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md) · 2026-07-17 (bijgewerkt 2026-07-17) · HTML: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company

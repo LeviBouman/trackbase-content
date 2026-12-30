@@ -8,22 +8,22 @@ alternate_language: nl-NL
 alternate: https://trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company
 alternate_markdown: https://content.trackbase.ai/nl/blog/track-what-chatgpt-says-about-your-company.md
 date_published: 2026-07-17
-date_modified: 2026-07-17
+date_modified: 2026-12-30
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/Oiwzqo9nTYlX0NYeqVkv7kfstM.png
-word_count: 1422
-reading_time_minutes: 6
+word_count: 1489
+reading_time_minutes: 7
 ---
 
 # How to Track What ChatGPT Says About Your Company: A Complete 2026 Guide
 
 > A six-step method to track your brand across ChatGPT and 10 other AI models: build a prompt library, score your visibility, and turn the results into action.
 
-*By Levi Bouman · Published 2026-07-17 · Updated 2026-07-17 · Original article: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company*
+*By Levi Bouman · Published 2026-07-17 · Updated 2026-12-30 · Original article: https://trackbase.ai/blog/track-what-chatgpt-says-about-your-company*
 
 Somewhere today, a potential customer asked ChatGPT a question you would love to answer. The model named a few brands. Maybe yours, probably not. This guide covers how to find out, and how to set up tracking that tells you whether it is getting better.
 
@@ -75,7 +75,7 @@ This is the point of automation. A tracking platform runs every prompt against e
 
 Reading responses is not measuring. Use a fixed scoring model so week 12 is comparable with week 1. The core metric:
 
-**AI** [**Visibility Score**](https://trackbase.ai/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different) **= (prompts where your brand appears ÷ total prompts tracked) × 100**
+**AI** [**Visibility Score**](https://trackbase.ai/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different) **\= (prompts where your brand appears ÷ total prompts tracked) × 100**
 
 If you track 25 prompts and appear in 4 answers, your visibility is 16 percent. Alongside it, record:
 
@@ -146,6 +146,10 @@ A ranking is a position in a list of links. An AI answer is a synthesized recomm
 ### How many prompts should I track?
 
 Twenty to thirty covers most SMB cases well. Below fifteen, single answers swing your averages too hard. Hundreds only make sense for enterprises with many product lines.
+
+### Does this cover ChatGPT Ads too?
+
+No. This guide measures organic answers. If you also run ads inside ChatGPT, measure them separately with Ads Manager, the OpenAI Pixel and your own analytics, and then compare the results with your organic visibility for the same prompts. Our guide on [how to measure ChatGPT Ads performance](https://trackbase.ai/blog/how-to-measure-chatgpt-ads-performance) walks through it, and the [ChatGPT Ads feature](https://trackbase.ai/features/chatgpt-ads) shows both in one place.
 
 ### When should I switch from a spreadsheet to a tool?
 
