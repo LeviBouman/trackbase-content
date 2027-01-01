@@ -8,22 +8,22 @@ alternate_language: en
 alternate: https://trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services
 alternate_markdown: https://content.trackbase.ai/blog/how-do-i-know-if-ai-recommends-my-products-or-services.md
 date_published: 2026-09-08
-date_modified: 2026-09-08
+date_modified: 2027-01-01
 author: "Levi Bouman"
 author_url: https://trackbase.ai/blog/author/levi-bouman
 publisher: Trackbase
 publisher_url: https://trackbase.ai
 category: "AI Visibility"
 image: https://framerusercontent.com/images/auBlO5wKR4VmPRe4qYTj859rtU.png
-word_count: 822
-reading_time_minutes: 4
+word_count: 1236
+reading_time_minutes: 6
 ---
 
 # Hoe weet je of AI-tools jouw producten of diensten aanbevelen?
 
 > Eén enkele ChatGPT-check zegt je niets. Ontdek hoe je een herhaalbare test opzet om te zien of AI-modellen je merk daadwerkelijk aanbevelen, citeren of juist negeren.
 
-*Door Levi Bouman · Gepubliceerd 2026-09-08 · Bijgewerkt 2026-09-08 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services*
+*Door Levi Bouman · Gepubliceerd 2026-09-08 · Bijgewerkt 2027-01-01 · Oorspronkelijk artikel: https://trackbase.ai/nl/blog/how-do-i-know-if-ai-recommends-my-products-or-services*
 
 Je hebt ChatGPT vast al eens gevraagd wat het van je product vindt. Het antwoord stelde je gerust of was een harde klap, en daarna ging je weer door. **Zo'n eenmalige check zegt je bijna niets. AI-antwoorden zijn namelijk stochastisch en veranderen bij elke poging.**
 
@@ -79,11 +79,53 @@ Laat dezelfde promptset los op zoveel mogelijk platforms. Het patroon van waar j
 
 Dit is ook het moment om [feitelijke onjuistheden over je merk](https://trackbase.ai/nl/blog/fix-what-ai-gets-wrong-about-your-brand) te spotten voor ze zich verspreiden. Een verkeerde prijs of een verouderde functie die door modellen wordt herhaald, wordt bij elke nieuwe vraag alleen maar groter.
 
+## Hoe scoor je wat je vindt?
+
+**Geef elk antwoord een simpele score, zodat je weken kunt vergelijken.** Een spreadsheet is genoeg om te beginnen. Noteer per prompt en model de fase uit het lijstje hierboven en de positie in het antwoord, en tel alles op:
+
+| Signaal | Wat noteer je? | Waarom het telt |
+| --- | --- | --- |
+| Named | Ja of nee, en de positie in de lijst | Laat zien of je de shortlist haalt |
+| Cited | Welke van je URL's, als die er zijn | Laat zien welke pagina's modellen vertrouwen |
+| Sentiment | Positieve, neutrale of negatieve formulering | Een vermelding met kanttekeningen kan meer schaden dan stilte |
+| Concurrenten | Wie er in jouw plaats wordt genoemd | Vertelt met wie je moet benchmarken |
+| Juistheid | Prijs, functies en locatie kloppen of niet | Foute feiten stapelen zich op over modellen |
+
+Trackbase doet deze scoring voor je: elk antwoord krijgt een score van 0-100, opgebouwd uit vermelding, sentiment, positie en frequentie, gemiddeld per dag. De werking lees je in [hoe Trackbase je Visibility Score berekent](https://trackbase.ai/nl/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different).
+
+## Welke fouten maken het resultaat onbetrouwbaar?
+
+**De meeste verkeerde conclusies komen voort uit de methode, niet uit de AI.** Let op deze valkuilen:
+
+-   **Gepersonaliseerde sessies.** Je eigen accountgeschiedenis kan een antwoord kleuren. Test vanuit schone sessies of gebruik een tool die prompts zonder persoonlijke context draait.
+
+-   **Alleen merkprompts.** De vraag "is \[merk\] goed?" meet herkenning, geen aanbeveling.
+
+-   **De promptset wijzigen.** Herformuleer je wekelijks je prompts, dan weet je niet of het model of de vraag is veranderd.
+
+-   **Eén model, één run.** Stuur alleen bij op patronen die over runs en platforms heen terugkomen.
+
+-   **De taal negeren.** Een Nederlandse koper stelt andere vragen dan een Engelse en modellen antwoorden anders. Verkoop je in Nederland, neem dan Nederlandse prompts mee, zoals we beschrijven in [AI-zichtbaarheid volgen per land en taal](https://trackbase.ai/nl/blog/how-to-track-ai-visibility-across-countries-and-languages).
+
 ## Hoe maak je hier een vaste gewoonte van?
 
 **Meet volgens een vast schema, log elke verandering en stuur alleen bij op patronen die minstens drie runs standhouden.** Een simpel wekelijks ritme werkt het best: draai je vaste promptset, noteer welk model je noemde of citeerde, check of je content of PR van vorige week effect had, en kies één belangrijk gat om te dichten voor de volgende ronde.
 
 Dit handmatig doen in vijf browsertabs is leuk voor een paar prompts, maar loopt snel spaak als je meerdere modellen en een groeiende prompt-bibliotheek wil bijhouden. Dat is precies wat [Trackbase automates](https://trackbase.ai/nl/blog/inside-the-trackbase-dashboard-track-analyze-act-in-one-view): prompts draaien dagelijks op 11 modellen, elke reactie wordt opgeslagen inclusief [mentions and citations](https://trackbase.ai/nl/blog/mentions-vs-citations-why-both-matter-for-your-ai-visibility), en je krijgt een [Visibility Score](https://trackbase.ai/nl/blog/how-trackbase-calculates-your-visibility-score-and-why-its-different) die je week na week ziet veranderen in plaats van dat je moet gissen.
+
+## FAQ
+
+### Hoe vaak moet ik controleren of AI mijn product aanbeveelt?
+
+Wekelijks is een prima ritme voor een vaste promptset; dagelijkse tracking neemt het handwerk weg. Stuur bij op trends over meerdere runs, niet op één antwoord.
+
+### Kan dit gratis?
+
+Ja, voor een momentopname. De [gratis AI visibility checker](https://trackbase.ai/free-ai-visibility-checker) test een domein in ChatGPT, Gemini en Perplexity. Voor trends in de tijd heb je herhaalde runs nodig; abonnementen starten bij €49 per maand op de [prijspagina](https://trackbase.ai/pricing).
+
+### Wat als AI mijn product verkeerd beschrijft?
+
+Zoek de bron waar het model op leunde, corrigeer die daar (je eigen site, reviewplatforms, bedrijvengidsen) en blijf meten tot de antwoorden veranderen. In onze gids over [corrigeren wat AI fout zegt over je merk](https://trackbase.ai/nl/blog/fix-what-ai-gets-wrong-about-your-brand) staan de stappen.
 
 ## Klaar om te winnen in AI-search?
 
